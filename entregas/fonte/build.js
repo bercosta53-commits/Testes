@@ -101,12 +101,12 @@ S.cover = (s, ctx) => {
   bg(s, 'dark');
   s.addImage({ path: A + 'cover.jpg', x: 6.65, y: 0, w: 6.68, h: 7.5 });
   chrome(s, ctx, true);
-  marker(s, ctx.exec ? 'VERSÃO EXECUTIVA · DEZEMBRO 2026' : 'PROPOSTA DE CONTINUIDADE · DEZEMBRO 2026', { f: M, s: 7.5, x: X0, y: 1.74, h: 0.26, cs: 1.2, b: false });
+  marker(s, 'STRATEGIC GROWTH PARTNERSHIP 2027' + (ctx.exec ? ' · VERSÃO EXECUTIVA' : ' · DEZEMBRO 2026'), { f: M, s: 7.5, x: X0, y: 1.74, h: 0.26, cs: 1.2, b: false });
   T(s, [run('Velora ', {}), run('× ', { color: LIME }), run('Lefosse', {})], { f: H, s: 27, b: true, c: 'FFFFFF', x: X0, y: 2.3, w: 5, h: 0.45, cs: -0.7 });
   T(s, [run('Do diagnóstico', { color: '8E8C8B', breakLine: true }), run('à execução.', { color: 'FFFFFF' })],
     { f: H, s: 54, b: true, x: X0, y: 2.9, w: 7.2, h: 1.75, ls: 0.92, cs: -1.6 });
-  T(s, 'A parceria de 2027 em Comercial, Growth e Projetos: transformar o que aprendemos em 2026 em resultado mensurável.',
-    { s: 15, c: DG, x: X0, y: 4.85, w: 5.6, h: 0.85, ls: 1.2 });
+  T(s, 'Em 2027, dar continuidade ao trabalho de 2026 nas frentes Comercial, Growth e Projetos, com foco em resultados mensuráveis.',
+    { s: 15, c: DG, x: X0, y: 4.85, w: 5.4, h: 0.85, ls: 1.2 });
   line(s, X0, 6.42, CW, 0, '3A3A3C', 0.75);
   T(s, [run('2026  ', { color: '8E8C8B' }), run('CONSTRUIR INTELIGÊNCIA', { color: DG })], { f: M, s: 8, x: X0, y: 6.56, w: 4, h: 0.18, cs: 1.3 });
   T(s, [run('2027  ', { color: LIME }), run('OPERAR, MEDIR E DECIDIR', { color: 'FFFFFF' })], { f: M, s: 8, x: 4.4, y: 6.56, w: 4, h: 0.18, cs: 1.3 });
@@ -115,15 +115,15 @@ S.cover = (s, ctx) => {
 
 S.resumo = (s, ctx) => {
   bg(s, 'light'); chrome(s, ctx);
-  crumb(s, 'RESUMO EXECUTIVO');
+  crumb(s, 'RESUMO EXECUTIVO', 'STRATEGIC GROWTH PARTNERSHIP 2027');
   chip(s, ctx.exec ? 'COMPLETA' : 'DETALHES', ctx.exec ? 'APRESENTAÇÃO DE 35 SLIDES E APÊNDICE' : 'CAPÍTULOS 02 A 06 E APÊNDICE');
-  head(s, 'A proposta em uma página', 'O mesmo investimento de 2026 passa a financiar a execução em três frentes.');
+  head(s, 'A proposta em uma página', 'A continuidade da parceria, com o mesmo investimento mensal e uma atuação ampliada em três frentes.');
   const rows = [
-    ['PONTO DE PARTIDA', '2026 construiu a inteligência.', ' O diagnóstico mostrou onde a Lefosse gera valor e onde ainda há espaço para crescer.'],
-    ['O QUE MUDA', 'Três frentes passam a operar juntas.', ' Comercial com funil e Analista de Pipeline, Growth convertendo e medindo os canais, Projetos implantando o que o diagnóstico recomendou.'],
-    ['INVESTIMENTO', 'R$ 32 mil por mês, o mesmo valor de 2026.', ' 50 horas mensais de equipe sênior, com escopo ampliado e a POC do Radar ABM incluída.'],
-    ['RETORNO', '[N] clientes que passam a uma segunda prática pagam o ano.', ' Em mediana, a segunda prática multiplica por 3,4 as horas do cliente.'],
-    ['DEZEMBRO DE 2027', 'A diretoria responde com dados às cinco perguntas que abriram o projeto.', ''],
+    ['PONTO DE PARTIDA', 'Em 2026, construímos uma visão mais clara', ' de como a Lefosse gera negócios e de onde há espaço para crescer.'],
+    ['O QUE MUDA', 'Três frentes complementares:', ' apoiar o desenvolvimento comercial, ampliar a contribuição dos canais de marketing e implementar os projetos priorizados no diagnóstico.'],
+    ['INVESTIMENTO', 'R$ 32 mil por mês, o mesmo valor mensal de 2026.', ' 50 horas de equipe sênior, com a atuação nos projetos e a implantação da POC do Radar ABM incluídas.'],
+    ['RETORNO', 'A expansão entre práticas é uma das oportunidades de retorno.', ' Clientes atendidos por duas práticas têm mediana de horas 3,4 vezes maior.'],
+    ['DEZEMBRO DE 2027', 'Indicadores que permitam à diretoria avaliar a evolução', ' das cinco questões que orientaram o trabalho.'],
   ];
   let y = 2.62;
   rows.forEach((r, i) => {
@@ -140,12 +140,12 @@ S.resumo = (s, ctx) => {
 S.ambicao = (s, ctx) => {
   bg(s, 'foco'); chrome(s, ctx, true);
   mono(s, 'AMBIÇÃO 2027', X0, 1.55, 4, LIME, 8.5, 1.4);
-  T(s, 'Transformar a Lefosse em uma operação que conecta autoridade de marca, inteligência comercial e tecnologia para crescer de forma mensurável.',
-    { f: H, s: 34, b: true, c: 'FFFFFF', x: X0, y: 1.95, w: 9.6, h: 2.5, ls: 1.0, cs: -1.0 });
+  T(s, 'Consolidar a Lefosse como referência em desenvolvimento de negócios, aproximando inteligência comercial, marketing e tecnologia para sustentar o crescimento.',
+    { f: H, s: 34, b: true, c: 'FFFFFF', x: X0, y: 1.95, w: 10.2, h: 2.5, ls: 1.0, cs: -1.0 });
   mono(s, 'METAS PARA DEZEMBRO DE 2027', X0, 4.85, 5, DG, 8, 1.3);
   line(s, X0, 5.15, CW, 0, '3A3A3C');
-  const m = [['90%', 'das propostas comerciais registradas no CRM'], ['100%', 'das etapas do funil com dono, critério e registro'],
-    ['8', 'projetos do diagnóstico em implantação ou piloto'], ['1', 'painel de contribuição do marketing para a diretoria']];
+  const m = [['90%', 'das propostas comerciais registradas no CRM'], ['100%', 'das etapas do funil com responsável, critério e registro'],
+    ['8', 'projetos priorizados em implantação ou piloto'], ['1', 'painel de contribuição do marketing para a diretoria']];
   m.forEach((k, i) => {
     const x = X0 + i * (CW / 4);
     T(s, k[0], { f: H, s: 40, b: true, c: LIME, x, y: 5.35, w: 2.6, h: 0.7, cs: -1.2 });
@@ -154,13 +154,14 @@ S.ambicao = (s, ctx) => {
 };
 
 const CHAPS = ['2026 em retrospecto', 'Estratégia e arquitetura', 'Comercial e inteligência', 'Growth e marketing digital', 'Projetos e execução', 'Investimento e retorno'];
-function divider(s, ctx, num, name, sub, active) {
+function divider(s, ctx, num, name, sub, active, desc) {
   bg(s, 'divisor'); chrome(s, ctx, true);
   T(s, [run('PARTE ' + num, { color: 'FFFFFF' }), run('  /  DE 0' + CHAPS.length, { color: DG })], { f: M, s: 8.5, x: X0, y: 1.03, w: 4, h: 0.2, cs: 1.4 });
   line(s, 0.72, 1.12, 0.18, 0, 'FFFFFF');
   T(s, num, { f: H, s: 150, b: true, c: 'FFFFFF', x: X0 - 0.08, y: 1.35, w: 5, h: 2.3, cs: -8, ls: 0.85 });
-  T(s, name, { f: H, s: 46, b: true, c: 'FFFFFF', x: X0, y: 3.75, w: 6.6, h: 1.6, cs: -1.4, ls: 0.95 });
-  T(s, sub, { s: 15, c: 'C9C6C3', x: X0, y: 5.4, w: 6.2, h: 0.8, ls: 1.2 });
+  T(s, name, { f: H, s: 40, b: true, c: 'FFFFFF', x: X0, y: 3.72, w: 6.9, h: 1.2, cs: -1.2, ls: 0.95, v: 'bottom' });
+  if (desc) mono(s, desc, X0, 5.1, 6.5, LIME, 8, 1.4);
+  T(s, sub, { s: 14, c: 'C9C6C3', x: X0, y: 5.42, w: 6.4, h: 0.8, ls: 1.22 });
   const top = 1.75, rh = 0.56;
   CHAPS.forEach((n, i) => {
     const y = top + i * rh, on = i === active;
@@ -170,27 +171,27 @@ function divider(s, ctx, num, name, sub, active) {
   });
   line(s, 8.2, top + CHAPS.length * rh, 4.23, 0, DL);
 }
-S.div1 = (s, c) => divider(s, c, '01', '2026 em retrospecto', 'A parceria, o desafio da diretoria e o que o diagnóstico revelou.', 0);
-S.div2 = (s, c) => divider(s, c, '02', 'Estratégia e arquitetura', 'Como as três frentes se organizam e como as horas acompanham a demanda.', 1);
-S.div3 = (s, c) => divider(s, c, '03', 'Comercial e inteligência', 'Funil, Analista de Pipeline, carteira e Radar ABM na rotina comercial, e como chegamos lá.', 2);
-S.div4 = (s, c) => divider(s, c, '04', 'Growth e marketing digital', 'O marketing converte a atenção que já conquistou e mede a sua contribuição.', 3);
-S.div5 = (s, c) => divider(s, c, '05', 'Projetos e execução', 'Os oito projetos do diagnóstico, o método para implantá-los, o cronograma e a equipe.', 4);
-S.div6 = (s, c) => divider(s, c, '06', 'Investimento e retorno', 'A conta que sustenta a decisão e a estratégia de 2027 em uma página.', 5);
+S.div1 = (s, c) => divider(s, c, '01', '2026 em retrospecto', 'O trabalho realizado em 2026, os desafios da diretoria e os principais aprendizados.', 0, 'DISCOVERY LEFOSSE 2026');
+S.div2 = (s, c) => divider(s, c, '02', 'Estratégia e arquitetura', 'Como organizamos as três frentes de trabalho e adaptamos a capacidade às prioridades da Lefosse.', 1, 'STRATEGIC GROWTH PARTNERSHIP 2027');
+S.div3 = (s, c) => divider(s, c, '03', 'Business Development\n& Intelligence', 'Estruturar o acompanhamento comercial, desenvolver a carteira e incorporar inteligência de mercado à rotina das práticas.', 2, 'FRENTE A · VISÃO E OPERAÇÃO COMERCIAL');
+S.div4 = (s, c) => divider(s, c, '04', 'Digital Marketing\n& Growth', 'Ampliar os resultados dos canais de marketing, a partir da presença que a Lefosse já conquistou, e medir sua contribuição para o negócio.', 3, 'FRENTE B · CRESCIMENTO E EFICIÊNCIA');
+S.div5 = (s, c) => divider(s, c, '05', 'Strategic Implementation\n& Governance', 'Os oito projetos priorizados, as etapas de implantação, o cronograma e a organização das equipes.', 4, 'FRENTE C · EXECUÇÃO E CONTINUIDADE');
+S.div6 = (s, c) => divider(s, c, '06', 'Investimento e retorno', 'O investimento, as oportunidades de retorno e a visão consolidada do trabalho em 2027.', 5);
 
 S.desafio = (s, ctx) => {
   bg(s, 'light'); chrome(s, ctx);
   crumb(s, cc(ctx), 'O DESAFIO DA DIRETORIA');
   refChip(s, ctx, 'desafio');
-  head(s, 'O desafio da diretoria', 'Uma pergunta abriu o trabalho em 2026 e se desdobrou em cinco.');
+  head(s, 'O desafio da diretoria', 'Cinco questões orientam a evolução da contribuição do marketing para o negócio.');
   rect(s, X0, 2.7, 4.1, 3.9, INK);
   mono(s, 'QUESTÃO ESTRATÉGICA', X0 + 0.35, 3.0, 3.5, LIME, 8, 1.3);
   T(s, 'Como ampliar o valor do Marketing para o negócio?', { f: H, s: 27, b: true, c: 'FFFFFF', x: X0 + 0.35, y: 3.4, w: 3.45, h: 1.9, ls: 1.0, cs: -0.7 });
-  T(s, 'A resposta envolve Marketing, BD, práticas e TI. Cada um com o seu papel.', { s: 12.5, c: DG, x: X0 + 0.35, y: 5.6, w: 3.4, h: 0.8, ls: 1.2 });
+  T(s, 'A resposta envolve Marketing, BD, práticas e TI, cada área com o seu papel.', { s: 12.5, c: DG, x: X0 + 0.35, y: 5.6, w: 3.4, h: 0.8, ls: 1.2 });
   const q = [['Marketing como ativo de negócios', 'Contribuição identificável no resultado do escritório.'],
-    ['O retorno de cada canal', 'Investimento, contribuição e retorno econômico relacionados.'],
-    ['100% do funil mapeado', 'Do primeiro contato ao mandato, com registro em cada etapa.'],
-    ['Canais que geram oportunidades', 'Site, Radar e redes integrados à jornada de aquisição.'],
-    ['Uma cultura de growth', 'Time, processo e ferramentas orientados a teste e dado.']];
+    ['O retorno dos canais', 'Investimento, contribuição e retorno econômico relacionados.'],
+    ['Visibilidade de todo o funil', '100% das etapas mapeadas, do primeiro contato ao mandato.'],
+    ['Canais que geram oportunidades', 'Site, Radar Lefosse e redes integrados à jornada de aquisição.'],
+    ['Uma cultura de melhoria contínua', 'Equipes, processos e ferramentas para testar, aprender e decidir com dados.']];
   q.forEach((r, i) => {
     const y = 2.7 + i * 0.78;
     line(s, 5.55, y, 6.88, 0, i === 0 ? INK : LINE);
@@ -203,23 +204,23 @@ S.desafio = (s, ctx) => {
 
 S.retro = (s, ctx) => {
   bg(s, 'light'); chrome(s, ctx);
-  crumb(s, cc(ctx), 'RETROSPECTIVA 2026');
-  head(s, '2026 em retrospecto', 'Uma parceria que começou no Marketing e virou agenda da diretoria.');
+  crumb(s, cc(ctx), 'DISCOVERY LEFOSSE 2026');
+  head(s, '2026 em retrospecto', 'Uma parceria iniciada no Marketing que passou a contribuir também com a agenda de Negócios.');
   s.addImage({ path: A + 'retro.jpg', x: X0, y: 2.7, w: 4.6, h: 2.35 });
   rect(s, X0, 5.2, 4.6, 1.45, INK);
-  mono(s, 'ALÉM DO ESCOPO', X0 + 0.3, 5.38, 3, LIME, 7.5, 1.2);
-  T(s, 'Inteligência comercial', { f: H, s: 17, b: true, c: 'FFFFFF', x: X0 + 0.3, y: 5.6, w: 4, h: 0.32, cs: -0.3 });
-  T(s, 'A análise de carteira, cross-sell e funil abriu uma nova frente de valor para Negócios.', { s: 11.5, c: DG, x: X0 + 0.3, y: 5.97, w: 4.05, h: 0.6, ls: 1.15 });
-  const it = [['Integração sem atrito', 'Marketing, BD, Dados e Velora trabalhando como uma equipe, sob a coordenação de Marketing.'],
-    ['Percepções materializadas', 'O que o time já sentia virou número, causa e recomendação.'],
-    ['Soluções reconhecidas', 'Recomendações práticas, validadas pela diretoria.'],
-    ['Agenda de transformação', 'Uma visão clara dos projetos e do impacto de cada um no escritório.']];
+  mono(s, 'AMPLIAÇÃO DO TRABALHO', X0 + 0.3, 5.4, 3, LIME, 7.5, 1.2);
+  T(s, 'Inteligência comercial', { f: H, s: 17, b: true, c: 'FFFFFF', x: X0 + 0.3, y: 5.62, w: 4, h: 0.32, cs: -0.3 });
+  T(s, 'A análise de carteira, cross-selling e funil trouxe novas leituras para a área de Negócios.', { s: 11.5, c: DG, x: X0 + 0.3, y: 5.99, w: 4.0, h: 0.6, ls: 1.15 });
+  const it = [['Trabalho integrado', 'Marketing, BD, Dados e Velora atuando como uma equipe, sob a coordenação de Marketing.'],
+    ['Mais clareza sobre a operação', 'Os dados ajudaram a aprofundar questões que as equipes já identificavam.'],
+    ['Recomendações discutidas', 'Propostas práticas, discutidas e validadas com a diretoria.'],
+    ['Prioridades para 2027', 'Uma visão mais clara das iniciativas e do seu potencial de impacto.']];
   it.forEach((r, i) => {
-    const cx = 6.0 + (i % 2) * 3.25, cy = 2.7 + Math.floor(i / 2) * 2.0;
-    line(s, cx, cy, 3.0, 0, INK);
-    T(s, '0' + (i + 1), { f: H, s: 40, b: true, c: G3, x: cx, y: cy + 0.12, w: 1.2, h: 0.65, cs: -1.5 });
-    T(s, r[0], { f: H, s: 16, b: true, x: cx, y: cy + 0.82, w: 3.0, h: 0.3, cs: -0.2 });
-    T(s, r[1], { s: 11.5, c: G1, x: cx, y: cy + 1.15, w: 2.95, h: 0.75, ls: 1.15 });
+    const cx = 6.0 + (i % 2) * 3.27, cy = 2.7 + Math.floor(i / 2) * 2.0;
+    line(s, cx, cy, 3.1, 0, INK);
+    T(s, '0' + (i + 1), { f: H, s: 34, b: true, c: G3, x: cx, y: cy + 0.16, w: 1.2, h: 0.55, cs: -1.2 });
+    T(s, r[0], { f: H, s: 15, b: true, x: cx, y: cy + 0.82, w: 3.15, h: 0.3, cs: -0.3 });
+    T(s, r[1], { s: 11.5, c: G1, x: cx, y: cy + 1.15, w: 3.0, h: 0.75, ls: 1.15 });
   });
 };
 
@@ -229,11 +230,11 @@ S.achados = (s, ctx) => {
   chrome(s, ctx, true);
   crumb(s, cc(ctx), 'ACHADOS EM NÚMEROS', true);
   refChip(s, ctx, 'achados', true);
-  head(s, 'Quatro números mudaram a conversa.', 'O diagnóstico transformou percepções em evidência.', true, { w: 7.6 });
+  head(s, 'Quatro achados que orientam 2027', 'Dados do Discovery que sustentam as prioridades da proposta.', true, { w: 7.6 });
   const n = [['0 de 7.298', 'casos com origem registrada no CRM antes do contrato.'],
     ['13,7%', 'dos clientes concentram 68,9% das horas.'],
-    ['3,4×', 'mais horas quando o cliente passa de uma para duas práticas.'],
-    ['R$ 527 mil', 'por ano em mídia equivalente já gerados pelo Google, com potencial de R$ 1 milhão.']];
+    ['3,4×', 'mediana de horas de clientes atendidos por duas práticas, em comparação com uma.'],
+    ['R$ 527 mil', 'valor anual estimado em mídia equivalente gerado pelo Google, com potencial de R$ 1 milhão.']];
   n.forEach((k, i) => {
     const x = X0 + (i % 2) * 3.75, y = 2.8 + Math.floor(i / 2) * 1.9;
     line(s, x, y, 3.45, 0, DL);
@@ -244,16 +245,16 @@ S.achados = (s, ctx) => {
 
 S.frentes = (s, ctx) => {
   bg(s, 'light'); chrome(s, ctx);
-  crumb(s, cc(ctx), 'DIAGNÓSTICO POR FRENTE');
-  head(s, 'Diagnóstico por frente', 'Seis frentes analisadas, cada uma com um caminho de execução definido.');
-  const hdr = ['FRENTE', 'ANTES', 'TRABALHO VELORA EM 2026', 'RESULTADO ESPERADO'];
+  crumb(s, cc(ctx), 'DIAGNÓSTICO POR ÁREA');
+  head(s, 'Diagnóstico por área', 'Seis áreas analisadas no Discovery, do ponto de partida ao resultado esperado.');
+  const hdr = ['ÁREA', 'PONTO DE PARTIDA', 'AVANÇOS DO TRABALHO EM 2026', 'RESULTADO ESPERADO'];
   const rows = [
-    ['Perfil de cliente ideal', 'Visão inicial, sem base estruturada sobre o cliente ideal.', 'ICP definido a partir da base: quem gera mais valor e por quê.', 'Aquisição direcionada ao perfil certo, com menos dispersão comercial.'],
-    ['Comercial', 'Oportunidades sem visibilidade; o funil terminava no encaminhamento ao sócio.', 'Fluxo comercial mapeado e papel desenhado para orquestrar as oportunidades.', 'Funil rastreável, SLA definido e dados para priorizar e decidir.'],
+    ['Perfil de cliente ideal', 'Visão inicial, sem base estruturada sobre o cliente ideal.', 'Critérios de segmentação a partir da base: perfis de maior valor e suas características.', 'Aquisição direcionada ao perfil certo, com menos dispersão comercial.'],
+    ['Comercial', 'Visibilidade limitada após o encaminhamento ao sócio.', 'Fluxo comercial mapeado e responsabilidades propostas para acompanhar as oportunidades.', 'Funil rastreável, SLA definido e dados para priorizar e decidir.'],
     ['Canais proprietários', 'Site estruturado, com baixa conversão e pouca rastreabilidade.', 'Elementos-chave do site otimizados e experimentos de newsletter desenhados.', 'Mais conversão do tráfego orgânico e leads com origem identificada.'],
-    ['SEO e busca com IA', 'Presença forte nas buscas, com CTR baixo em resultados-chave.', 'Plano para elevar cliques e otimizar a presença em respostas de IA.', 'Mais tráfego qualificado e mais citações da firma pela IA.'],
-    ['CRM e relacionamento', 'Automação incipiente e pouca leitura da base.', 'Estratégia de relacionamento, automações e lead scoring.', 'Base qualificada, leads priorizados e régua mensurável.'],
-    ['Dados', 'Camada de dados com lacunas de estrutura e configuração.', 'Direcionamento claro para estruturar a camada de dados.', 'Atribuição confiável entre canais para decidir com dados.']];
+    ['SEO e busca com IA', 'Presença forte nas buscas, com CTR baixo em resultados-chave.', 'Plano para elevar cliques e ampliar a presença em respostas de IA.', 'Mais tráfego qualificado e mais citações da Lefosse pela IA.'],
+    ['CRM e relacionamento', 'Espaço para ampliar automações e conhecimento da base.', 'Estratégia de relacionamento, automações e qualificação de contatos.', 'Base qualificada, contatos priorizados e régua mensurável.'],
+    ['Dados', 'Lacunas identificadas na estrutura de coleta e configuração.', 'Direcionamento para estruturar a camada de dados.', 'Atribuição confiável entre canais para decidir com dados.']];
   const bH = { type: 'solid', pt: 0.75, color: INK }, bL = { type: 'solid', pt: 0.5, color: LINE }, bN = { type: 'none' };
   const data = [hdr.map(h => ({ text: h, options: { fontFace: M, fontSize: 7.5, color: G1, charSpacing: 1, border: [bN, bN, bH, bN], margin: [0, 0.08, 0.08, 0], valign: 'bottom' } }))];
   rows.forEach(r => data.push(r.map((c, j) => ({ text: c, options: { fontFace: j === 0 ? H : B, bold: j === 0 || j === 2, fontSize: j === 0 ? 12.5 : 10.5, color: j === 0 || j === 2 ? INK : G1, border: [bN, bN, bL, bN], margin: [0.07, 0.12, 0.07, 0], valign: 'middle', fill: j === 2 ? { color: TINT } : undefined } }))));
@@ -263,14 +264,14 @@ S.frentes = (s, ctx) => {
 S.interdep = (s, ctx) => {
   bg(s, 'light'); chrome(s, ctx);
   crumb(s, cc(ctx), 'O DESAFIO DE 2027');
-  head(s, 'O desafio de 2027', 'Os três desafios se alimentam, e só um modelo integrado leva o crescimento ao resultado.');
-  const items = [['Desenvolvimento comercial', 'Oportunidades com dono, critério e registro.'], ['Marketing e canais', 'Atenção convertida em contato e contribuição.'], ['Transformação da operação', 'Projetos que tiram o diagnóstico do papel.']];
+  head(s, 'O desafio de 2027', 'Três desafios complementares, que podem avançar de forma integrada.');
+  const items = [['Desenvolvimento comercial', 'Oportunidades acompanhadas do início ao desfecho.'], ['Marketing e canais', 'Mais oportunidades a partir da presença da marca e dos canais.'], ['Implementação dos projetos', 'Melhorias priorizadas no diagnóstico, em implantação.']];
   items.forEach((r, i) => {
     const y = 2.85 + i * 1.05;
     line(s, X0, y, 4.6, 0, i === 0 ? INK : LINE);
     T(s, '0' + (i + 1), { f: H, s: 22, b: true, c: G3, x: X0, y: y + 0.16, w: 0.6, h: 0.4, cs: -0.6 });
     T(s, r[0], { f: H, s: 16, b: true, x: X0 + 0.7, y: y + 0.17, w: 3.9, h: 0.3, cs: -0.2 });
-    T(s, r[1], { s: 11.5, c: G1, x: X0 + 0.7, y: y + 0.5, w: 3.9, h: 0.3 });
+    T(s, r[1], { s: 11.5, c: G1, x: X0 + 0.7, y: y + 0.5, w: 3.8, h: 0.45, ls: 1.12 });
   });
   line(s, X0, 2.85 + 3 * 1.05, 4.6, 0, LINE);
   // Venn
@@ -289,7 +290,7 @@ S.interdep = (s, ctx) => {
   mono(s, 'CRESCIMENTO', 10.75, cy - 0.1, 1.68, INK, 7.5, 1.0, 'right');
   T(s, 'mensurável', { s: 11, c: G1, x: 10.75, y: cy + 0.12, w: 1.68, h: 0.25, a: 'right' });
   line(s, X0, 6.28, CW, 0, INK);
-  T(s, [run('Uma estratégia, várias competências ', { color: INK, bold: true }), run('e uma agenda contínua de evolução, sob a mesma visão da diretoria.', { color: G1 })],
+  T(s, [run('Uma agenda comum de evolução, ', { color: INK, bold: true }), run('alinhada às prioridades da diretoria.', { color: G1 })],
     { s: 14, x: X0, y: 6.42, w: CW, h: 0.32 });
 };
 
@@ -297,17 +298,17 @@ S.arquitetura = (s, ctx) => {
   bg(s, 'vidro'); chrome(s, ctx, true);
   crumb(s, cc(ctx), 'ARQUITETURA 2027', true);
   refChip(s, ctx, 'arquitetura', true, ' A 13');
-  head(s, 'Arquitetura 2027', 'Três frentes integradas: a Frente A cria o dado que permite ao Marketing provar a sua contribuição.', true);
-  mono(s, '12 MESES  ·  50 HORAS MENSAIS DE EQUIPE SÊNIOR', X0, 2.6, 6, LIME, 7.5, 1.2);
+  head(s, 'Arquitetura 2027', 'Três frentes complementares: desenvolvimento comercial, contribuição do marketing e projetos.', true);
+  mono(s, 'STRATEGIC GROWTH PARTNERSHIP 2027  ·  12 MESES  ·  50 HORAS MENSAIS', X0, 2.6, 8, LIME, 7.5, 1.2);
   const xs = [0.833, 4.854, 8.896], cy = 2.98, cw = 3.6;
-  const cards = [['FRENTE A', 'Comercial e inteligência', 'Contas e oportunidades', ['Funil e RevOps', 'Analista de Pipeline', 'Gestão de carteira', 'Radar ABM']],
-    ['FRENTE B', 'Growth e marketing digital', 'Canais, jornadas e mensuração', ['SEO e busca com IA', 'Conversão', 'Relacionamento', 'Data layer e painel']],
-    ['FRENTE C · TRANSVERSAL', 'Projetos estruturantes', 'Os oito projetos do diagnóstico', ['15 horas mensais protegidas', 'Três ondas de implantação', 'Quatro portões por projeto', 'Execução técnica à parte']]];
+  const cards = [['FRENTE A · VISÃO E OPERAÇÃO COMERCIAL', 'Business Development\n& Intelligence', 'Contas e oportunidades', ['Funil e RevOps', 'Analista de Pipeline', 'Gestão de carteira', 'Radar ABM']],
+    ['FRENTE B · CRESCIMENTO E EFICIÊNCIA', 'Digital Marketing\n& Growth', 'Canais, jornadas e mensuração', ['SEO e busca com IA', 'Conversão', 'Relacionamento', 'Camada de dados e painel']],
+    ['FRENTE C · EXECUÇÃO E CONTINUIDADE', 'Strategic Implementation\n& Governance', 'Os oito projetos priorizados', ['15 horas mensais nos honorários', 'Três ondas de implantação', 'Quatro etapas com validação', 'Execução técnica contratada à parte']]];
   cards.forEach((c, i) => {
-    const x = xs[i] + 0.3, w = cw - 0.6;
-    mono(s, c[0], x, cy + 0.3, w, LIME, 7.5, 1.2);
-    T(s, c[1], { f: H, s: 20, b: true, c: 'FFFFFF', x, y: cy + 0.58, w, h: 0.8, ls: 1.0, cs: -0.5 });
-    mono(s, 'OBJETO', x, cy + 1.42, w, DG, 6.5, 1.0);
+    const x = xs[i] + 0.28, w = cw - 0.5;
+    mono(s, c[0], x, cy + 0.3, w, LIME, 6.5, 0.8);
+    T(s, c[1], { f: H, s: 17, b: true, c: 'FFFFFF', x, y: cy + 0.58, w, h: 0.7, ls: 1.0, cs: -0.5 });
+    mono(s, 'FOCO DE ATUAÇÃO', x, cy + 1.42, w, DG, 6.5, 1.0);
     T(s, c[2], { s: 12, b: true, c: 'FFFFFF', x, y: cy + 1.62, w, h: 0.28 });
     c[3].forEach((t, j) => {
       line(s, x, cy + 2.05 + j * 0.33, w, 0, '3A3A3C');
@@ -319,7 +320,7 @@ S.arquitetura = (s, ctx) => {
 S.horas = (s, ctx) => {
   bg(s, 'light'); chrome(s, ctx);
   crumb(s, cc(ctx), 'CAPACIDADE');
-  head(s, 'Alocação das 50 horas', 'As horas se movem com a demanda do mês; só projetos e POC têm reserva fixa.');
+  head(s, 'Alocação das 50 horas', 'A distribuição acompanha as prioridades do mês, com reservas para projetos e para a POC.');
   const C = { P: INK, R: LIME, F: '59595A', G: G3, D: 'FFFFFF' };
   const ex = [['EXEMPLO 01', 'Um mês com a POC em curso', { P: 15, R: 10, F: 15, G: 7, D: 3 }],
     ['EXEMPLO 02', 'Um mês de testes nos canais', { P: 15, R: 0, F: 9, G: 19, D: 7 }],
@@ -334,7 +335,7 @@ S.horas = (s, ctx) => {
       s.addShape('rect', { x: x0 + col * 0.28, y: y0 + 0.66 + row * 0.28, w: 0.22, h: 0.22, fill: { color: C[kk] }, line: kk === 'D' ? { color: G2, width: 0.75 } : { type: 'none' } });
     });
   });
-  const leg = [['P', 'Projetos · 15h protegidas'], ['R', 'POC Radar · 10h enquanto durar'], ['F', 'Funil e oportunidades'], ['G', 'Canais e conversão'], ['D', 'Mensuração e dados']];
+  const leg = [['P', 'Projetos · 15h reservadas'], ['R', 'POC Radar · 10h enquanto durar'], ['F', 'Funil e oportunidades'], ['G', 'Canais e conversão'], ['D', 'Mensuração e dados']];
   let lx = X0;
   leg.forEach(l => {
     s.addShape('rect', { x: lx, y: 4.9, w: 0.14, h: 0.14, fill: { color: C[l[0]] }, line: l[0] === 'D' ? { color: G2, width: 0.75 } : { type: 'none' } });
@@ -343,31 +344,34 @@ S.horas = (s, ctx) => {
     lx += w + 0.35;
   });
   line(s, X0, 5.35, CW, 0, INK);
-  mono(s, 'O QUE MOVE AS HORAS', X0, 5.58, 3, G1, 7.5, 1.2);
-  const g = [['Demandas', 'A prioridade que a diretoria define no mês.'], ['Achados', 'O que os dados e os testes mostram.'], ['Entregas', 'O que cada gate e cada projeto pedem.']];
+  mono(s, 'CRITÉRIOS DE PRIORIZAÇÃO', X0, 5.58, 3, G1, 7.5, 1.2);
+  const g = [['Demandas', 'As prioridades definidas pela diretoria.'], ['Achados', 'O que os dados e os testes mostram.'], ['Entregas', 'As necessidades de cada etapa dos projetos.']];
   g.forEach((r, i) => {
     const x = 3.08 + i * 3.12;
     T(s, r[0], { f: H, s: 15, b: true, x, y: 5.52, w: 2.9, h: 0.3 });
     T(s, r[1], { s: 11.5, c: G1, x, y: 5.85, w: 2.85, h: 0.3 });
   });
-  T(s, 'Exemplos ilustrativos. A divisão do restante é decidida na reunião semanal.', { s: 10.5, c: G1, italic: true, x: X0, y: 6.48, w: CW, h: 0.3 });
+  T(s, 'Exemplos ilustrativos. A distribuição do restante é definida na reunião semanal.', { s: 10.5, c: G1, italic: true, x: X0, y: 6.48, w: CW, h: 0.3 });
 };
 
 S.h180 = (s, ctx) => {
   bg(s, 'light'); chrome(s, ctx);
   crumb(s, cc(ctx), 'IMPLEMENTAÇÃO');
-  head(s, 'Reserva para projetos', '180 horas por ano protegidas para tirar os projetos do papel, sem renegociar cada iniciativa.');
-  T(s, '180h', { f: H, s: 120, b: true, x: X0 - 0.05, y: 2.85, w: 6, h: 1.9, cs: -6, ls: 0.85 });
-  T(s, 'de reserva anual para projetos, 15 horas por mês, dentro do trabalho consultivo já incluído.',
-    { s: 15, c: G1, x: X0, y: 4.85, w: 5.2, h: 0.8, ls: 1.2 });
-  T(s, '8 projetos mapeados e priorizados. A execução técnica externa é aprovada à parte.', { s: 11, c: G1, italic: true, x: X0, y: 6.05, w: 5.2, h: 0.5 });
+  head(s, 'Reserva para projetos', 'Uma capacidade anual dedicada a priorizar, coordenar e acompanhar a implantação dos projetos.');
+  T(s, '180h', { f: H, s: 110, b: true, x: X0 - 0.05, y: 2.7, w: 6, h: 1.75, cs: -5.5, ls: 0.85 });
+  T(s, 'por ano para os projetos, 15 horas por mês, já incluídas nos honorários mensais.',
+    { s: 15, c: G1, x: X0, y: 4.5, w: 5.2, h: 0.6, ls: 1.2 });
+  rect(s, X0, 5.35, 5.4, 1.3, INK);
+  mono(s, 'DENTRO DOS HONORÁRIOS', X0 + 0.28, 5.55, 4, LIME, 7.5, 1.2);
+  T(s, 'A Velora atua nos projetos de forma contínua, como parte da rotina. Orçamento próprio só para parceiros, terceiros e ferramentas.',
+    { s: 12, c: 'FFFFFF', x: X0 + 0.28, y: 5.82, w: 4.85, h: 0.7, ls: 1.18 });
   const rx = 7.55, ry = 2.7, rw = 3.95;
   s.addImage({ path: A + 'ring.png', x: rx, y: ry, w: rw, h: rw });
   const c = { x: rx + rw / 2, y: ry + rw / 2 }, r = rw * 0.36;
   const steps = [['01 PRIORIZAR', 'impacto, esforço e dependências', c.x - 1.4, c.y - r - 0.6, 'center'],
-    ['02 ESPECIFICAR', 'escopo, custo e critério de aceite', c.x + r + 0.2, c.y - 0.22, 'left'],
-    ['03 COORDENAR', 'atividades e checkpoints', c.x - 1.4, c.y + r + 0.15, 'center'],
-    ['04 VALIDAR', 'aceite, indicadores e próximos passos', c.x - r - 2.3, c.y - 0.22, 'right']];
+    ['02 ESPECIFICAR', 'escopo, orçamento externo e critérios de validação', c.x + r + 0.2, c.y - 0.22, 'left'],
+    ['03 COORDENAR', 'atividades e pontos de acompanhamento', c.x - 1.4, c.y + r + 0.15, 'center'],
+    ['04 VALIDAR', 'validação, indicadores e próximos passos', c.x - r - 2.3, c.y - 0.22, 'right']];
   steps.forEach(st => {
     const w = st[4] === 'center' ? 2.8 : 2.1;
     T(s, st[0], { f: M, s: 8.5, b: true, x: st[2], y: st[3], w, h: 0.2, a: st[4], cs: 1.1 });
@@ -378,34 +382,50 @@ S.h180 = (s, ctx) => {
 
 S.bdv = (s, ctx) => {
   bg(s, 'light'); chrome(s, ctx);
-  crumb(s, 'FRENTE A', 'AMBIÇÃO E CAPACIDADES');
-  head(s, 'Frente A · Comercial e inteligência', 'Uma operação comercial previsível, com o cross-selling como motor de crescimento.');
+  crumb(s, 'FRENTE A', 'VISÃO E OPERAÇÃO COMERCIAL');
+  head(s, 'Business Development & Intelligence', 'Ampliar a visibilidade comercial e desenvolver novas oportunidades, com atenção à expansão entre práticas.');
   const cols = [['Inteligência de mercado', 'Mercado mapeado', 'Clientes, contas-alvo e espaços de expansão por prática.', 'Antecipação de demanda', 'Sinais e movimentos dos clientes que indicam oportunidade.'],
-    ['Disciplina comercial', 'Movimentação no CRM', 'Negociações, propostas e interações em uma base única.', 'Dinâmica estruturada', 'Rotinas, responsabilidades, playbooks e boas práticas.'],
-    ['Gestão de performance', 'Funil 100% mapeado', 'Etapas, critérios de passagem e indicadores do lead ao mandato.', 'Pipeline e conversão', 'Evolução e taxas de conversão por prática.'],
-    ['Expansão de carteira', 'Relacionamento distribuído', 'Relações e oportunidades distribuídas entre sócios e práticas.', 'Cross-selling', 'Oportunidades entre práticas, com estudos e inteligência de carteira.']];
+    ['Organização comercial', 'Registro das oportunidades', 'Negociações, propostas e interações em uma base única.', 'Rotina estruturada', 'Responsabilidades, guias de atuação e boas práticas.'],
+    ['Acompanhamento de resultados', 'Funil 100% mapeado', 'Etapas, critérios de passagem e indicadores, do contato ao mandato.', 'Pipeline e conversão', 'Evolução e taxas de conversão por prática.'],
+    ['Expansão de carteira', 'Mais relações na carteira', 'Apoiar a distribuição de relações e oportunidades entre sócios e práticas.', 'Cross-selling', 'Estudos de carteira para identificar e desenvolver oportunidades entre práticas.']];
   const w = CW / 4;
   cols.forEach((c, i) => {
     const x = X0 + i * w;
-    if (i === 3) rect(s, x - 0.02, 2.62, w - 0.12, 3.55, TINT);
+    if (i === 3) rect(s, x - 0.02, 2.62, w - 0.12, 3.02, TINT);
     line(s, x, 2.62, w - 0.25, 0, INK, 1);
     const px = x + (i === 3 ? 0.15 : 0), pw = w - 0.45;
-    mono(s, '0' + (i + 1), px, 2.8, 0.4, G1, 8, 0.8);
-    T(s, c[0], { f: H, s: 16, b: true, x: px, y: 3.05, w: pw, h: 0.55, ls: 1.0, cs: -0.3 });
-    T(s, c[1], { s: 12, b: true, x: px, y: 3.72, w: pw, h: 0.3 });
-    T(s, c[2], { s: 11, c: G1, x: px, y: 4.02, w: pw, h: 0.7, ls: 1.15 });
-    T(s, c[3], { s: 12, b: true, x: px, y: 4.85, w: pw, h: 0.3 });
-    T(s, c[4], { s: 11, c: G1, x: px, y: 5.15, w: pw, h: 0.7, ls: 1.15 });
+    mono(s, '0' + (i + 1), px, 2.78, 0.4, G1, 8, 0.8);
+    T(s, c[0], { f: H, s: 16, b: true, x: px, y: 3.0, w: pw, h: 0.55, ls: 1.0, cs: -0.3 });
+    T(s, c[1], { s: 12, b: true, x: px, y: 3.62, w: pw, h: 0.3 });
+    T(s, c[2], { s: 11, c: G1, x: px, y: 3.9, w: pw, h: 0.7, ls: 1.12 });
+    T(s, c[3], { s: 12, b: true, x: px, y: 4.68, w: pw, h: 0.3 });
+    T(s, c[4], { s: 11, c: G1, x: px, y: 4.96, w: pw, h: 0.7, ls: 1.12 });
   });
-  line(s, X0, 6.35, CW, 0, INK);
-  mono(s, 'COMO ENTREGAMOS', X0, 6.57, 2.2, G1, 7.5, 1.2);
-  T(s, 'Quatro passos ao longo do ano: desenhar, pilotar, adotar e escalar. Detalhe no slide ' + ctx.ref.comoA + '.', { s: 13, x: 3.08, y: 6.52, w: 9.35, h: 0.3 });
+  discovery(s, 5.78, [['P01', 'Analista de Pipeline'], ['P03', 'Lead score via IA'], ['P07', 'Lead via WhatsApp'], ['P04', 'Enriquecimento via IA'], ['POC', 'Radar ABM']],
+    'Quatro etapas no ano: desenho, piloto, adoção e expansão (slide ' + ctx.ref.comoA + ').');
 };
+// Discovery items that live inside a front + how it is delivered
+function discovery(s, y, items, how, dark) {
+  line(s, X0, y, CW, 0, dark ? DL : INK);
+  mono(s, 'DO DISCOVERY 2026  ·  PROJETOS DESTA FRENTE', X0, y + 0.14, 6, dark ? LIME : G1, 7.5, 1.2);
+  let x = X0;
+  items.forEach(it => {
+    const cw = 0.12 + it[0].length * 0.085;
+    rect(s, x, y + 0.4, cw + 0.1, 0.26, dark ? LIME : INK);
+    T(s, it[0], { f: M, s: 7.5, b: true, c: dark ? INK : 'FFFFFF', x, y: y + 0.44, w: cw + 0.1, h: 0.18, a: 'center' });
+    const tw = 0.3 + it[1].length * 0.075;
+    T(s, it[1], { s: 11, b: true, c: dark ? 'FFFFFF' : INK, x: x + cw + 0.2, y: y + 0.41, w: tw, h: 0.24 });
+    x += cw + 0.2 + tw + 0.12;
+  });
+  line(s, X0, y + 0.8, CW, 0, dark ? DL : LINE);
+  mono(s, 'COMO ENTREGAMOS', X0, y + 0.96, 2, dark ? LIME : G1, 7.5, 1.2);
+  T(s, how, { s: 12, c: dark ? 'FFFFFF' : INK, x: 3.08, y: y + 0.91, w: 9.35, h: 0.28 });
+}
 
 S.funil = (s, ctx) => {
   bg(s, 'light'); chrome(s, ctx);
   crumb(s, 'FRENTE A', 'FUNIL E REVOPS');
-  head(s, 'Funil e RevOps', 'Da entrada ao mandato, cada etapa passa a ter dono, critério e registro.');
+  head(s, 'Funil e RevOps', 'Do primeiro contato ao mandato, etapas e responsabilidades claras para acompanhar as oportunidades.');
   const st = [['LEAD', 'Contato e origem'], ['MQL', 'Aderência'], ['SQL', 'Qualificado'], ['REUNIÃO', 'Realizada'], ['PROPOSTA', 'Enviada'], ['NEGOCIAÇÃO', 'Status e prazo'], ['DESFECHO', 'Ganho ou perda']];
   const w = CW / 7;
   mono(s, 'MARKETING E BD', X0, 2.65, 4, G1, 7.5, 1.2);
@@ -418,7 +438,7 @@ S.funil = (s, ctx) => {
   });
   const b = [['Qualificação de entrada', 'Score ABC comercial: aderência, caso e urgência. Define a prioridade do atendimento.'],
     ['Responsabilidades', 'Marketing origina; BD e Analista qualificam e registram; a prática decide.'],
-    ['Visibilidade', 'Dono, origem, etapa, datas e desfecho. Conversão e tempo por etapa.']];
+    ['Visibilidade', 'Responsável, origem, etapa, datas e desfecho. Conversão e tempo por etapa.']];
   b.forEach((r, i) => {
     const x = X0 + i * (CW / 3);
     line(s, x, 4.25, CW / 3 - 0.35, 0, INK);
@@ -427,33 +447,33 @@ S.funil = (s, ctx) => {
   });
   line(s, X0, 6.15, CW, 0, LINE);
   mono(s, 'ENTREGAS', X0, 6.41, 2, G1, 7.5, 1.2);
-  T(s, 'Funil pactuado · regras de passagem · playbook · indicadores do pipeline', { f: H, s: 14, b: true, x: 3.08, y: 6.35, w: 9.3, h: 0.3 });
+  T(s, 'Funil acordado com as áreas · regras de passagem · guia de atuação · indicadores do pipeline', { f: H, s: 13, b: true, x: 3.08, y: 6.36, w: 9.35, h: 0.3 });
 };
 
 S.analista = (s, ctx) => {
   bg(s, 'light'); chrome(s, ctx);
   s.addImage({ path: A + 'analista.jpg', x: 9.2, y: 0.83, w: 4.13, h: 6.0 });
   crumb(s, 'FRENTE A', 'ANALISTA DE PIPELINE');
-  head(s, 'Analista de Pipeline', 'O sócio não abre o CRM, e o CRM não fica vazio.', false, { w: 7.9 });
-  T(s, 'Um papel interno que opera a pré-venda e libera a hora mais cara da firma. Contratação pela Lefosse; desenho, onboarding e ramp-up com a Velora.',
-    { s: 12.5, c: G1, x: X0, y: 2.62, w: 7.7, h: 0.65, ls: 1.18 });
+  head(s, 'Analista de Pipeline', 'Mais visibilidade das oportunidades, preservando o tempo dos sócios.', false, { w: 7.9 });
+  T(s, 'Uma função interna de apoio à pré-venda, ao acompanhamento das oportunidades e à qualidade dos registros. A Lefosse conduz a contratação, com apoio da Velora no desenho da função, na integração e no desenvolvimento inicial.',
+    { s: 12, c: G1, x: X0, y: 2.6, w: 7.7, h: 0.75, ls: 1.18 });
   const bN = { type: 'none' }, bH = { type: 'solid', pt: 0.75, color: INK }, bL = { type: 'solid', pt: 0.5, color: LINE };
   const hdr = ['ATIVIDADE', 'VELORA', 'LEFOSSE · ANALISTA', 'PRÁTICA'];
-  const rows = [['Perfil e playbook', 'Desenha', 'Contrata e valida', 'Contribui'], ['Onboarding e rotina', 'Apoia', 'Opera', 'Valida a passagem'],
-    ['Registro e follow-up', 'Orienta e revisa', 'Executa', 'Valida o essencial'], ['Reunião e negociação', 'Orienta', 'Acompanha', 'Decide'], ['Revisão aos 90 dias', 'Avalia', 'Avalia', 'Valida o piloto']];
+  const rows = [['Perfil e guia de atuação', 'Desenha', 'Contrata e valida', 'Contribui'], ['Integração e rotina', 'Apoia', 'Conduz', 'Valida a passagem'],
+    ['Registro e acompanhamento', 'Orienta e revisa', 'Executa', 'Valida o essencial'], ['Reunião e negociação', 'Orienta', 'Acompanha', 'Decide'], ['Revisão aos 90 dias', 'Avalia', 'Avalia', 'Valida o piloto']];
   const data = [hdr.map(h => ({ text: h, options: { fontFace: M, fontSize: 7.5, color: G1, charSpacing: 1, border: [bN, bN, bH, bN], margin: [0, 0.05, 0.06, 0] } }))];
   rows.forEach(r => data.push(r.map((c, j) => ({ text: c, options: { fontFace: j === 0 ? H : B, bold: j === 0, fontSize: j === 0 ? 12 : 11, color: j === 0 ? INK : G1, border: [bN, bN, bL, bN], margin: [0.05, 0.05, 0.05, 0], valign: 'middle' } }))));
-  s.addTable(data, { x: X0, y: 3.45, w: 7.7, colW: [2.3, 1.7, 1.95, 1.75], rowH: [0.3, 0.4, 0.4, 0.4, 0.4, 0.4] });
-  mono(s, 'PERFIL', X0, 6.0, 2, G1, 7.5, 1.2);
-  T(s, [run('Um tradutor entre BD, RevOps e as práticas. ', { bold: true, color: INK }), run('Concierge, nunca controle.', { color: G1, bold: true })],
-    { f: H, s: 16, x: X0, y: 6.25, w: 7.8, h: 0.35, cs: -0.2 });
+  s.addTable(data, { x: X0, y: 3.5, w: 7.7, colW: [2.55, 1.6, 1.85, 1.7], rowH: [0.3, 0.4, 0.4, 0.4, 0.4, 0.4] });
+  mono(s, 'PERFIL', X0, 5.95, 2, G1, 7.5, 1.2);
+  T(s, [run('Um elo entre Negócios, as práticas e a operação comercial, ', { bold: true, color: INK }), run('facilitando o fluxo de informações sem interferir na autonomia dos sócios.', { color: G1, bold: true })],
+    { f: H, s: 13.5, x: X0, y: 6.18, w: 7.8, h: 0.6, ls: 1.15, cs: -0.2 });
 };
 
 S.carteira = (s, ctx) => {
   bg(s, 'light'); chrome(s, ctx);
   crumb(s, 'FRENTE A', 'GESTÃO DE CARTEIRA');
   if (ctx.exec) refChip(s, ctx, 'carteira'); else chip(s, 'DIAGNÓSTICO 2026', '· P. 8 E 10');
-  head(s, 'Mais Lefosse dentro de quem já escolheu a Lefosse.', 'A segunda prática multiplica por 3,4 as horas do cliente. A carteira é o atalho para crescer.');
+  head(s, 'Expansão da carteira entre práticas', 'A mediana de horas de clientes atendidos por duas práticas é 3,4 vezes a dos atendidos por uma.');
   mono(s, 'MEDIANA DE HORAS POR CLIENTE, POR NÚMERO DE PRÁTICAS CONTRATADAS', X0, 2.68, 7.5, G1, 7.5, 1.1);
   s.addChart('bar', [{ name: 'Horas', labels: ['1 prática', '2', '3', '4', '5', '6'], values: [119, 401, 517, 898, 2532, 3651] }], {
     x: X0 - 0.1, y: 2.9, w: 7.4, h: 2.95, barDir: 'col', barGapWidthPct: 55,
@@ -462,20 +482,20 @@ S.carteira = (s, ctx) => {
     catAxisLabelColor: '605E5D', catAxisLabelFontFace: '+mn-lt', catAxisLabelFontSize: 10, catAxisLineShow: true, catAxisLineColor: 'B5B1AE',
     valAxisHidden: true, valGridLine: { style: 'none' }, catGridLine: { style: 'none' }, showLegend: false, valAxisMaxVal: 4200
   });
-  T(s, [run('3,4× ', { bold: true, color: INK }), run('da primeira para a segunda prática: de 119 para 401 horas por ano. Hoje, 72,4% dos clientes atendem com uma única prática.', { color: G1 })],
+  T(s, [run('3,4× ', { bold: true, color: INK }), run('da primeira para a segunda prática: medianas de 119 e 401 horas por ano. Hoje, 72,4% dos clientes são atendidos por uma única prática.', { color: G1 })],
     { s: 12, x: X0, y: 6.0, w: 7.2, h: 0.6, ls: 1.18 });
   rect(s, 8.75, 2.68, 3.68, 3.95, INK);
   mono(s, 'CONCENTRAÇÃO', 9.05, 2.95, 3, LIME, 7.5, 1.2);
   T(s, '68,9%', { f: H, s: 46, b: true, c: 'FFFFFF', x: 9.05, y: 3.2, w: 3.2, h: 0.8, cs: -1.5 });
   T(s, 'das horas concentram-se em 212 clientes.', { f: H, s: 15, b: true, c: 'FFFFFF', x: 9.05, y: 4.05, w: 3.1, h: 0.55, ls: 1.05 });
-  T(s, 'Velora e BD segmentam a carteira, os sócios pactuam as hipóteses de expansão e o Analista acompanha cada encaminhamento.',
+  T(s, 'Velora e BD analisam a carteira, os sócios avaliam possibilidades de expansão e o Analista acompanha os encaminhamentos.',
     { s: 11.5, c: DG, x: 9.05, y: 4.85, w: 3.1, h: 1.4, ls: 1.18 });
 };
 
 S.radar = (s, ctx) => {
   bg(s, 'feixe'); chrome(s, ctx, true);
-  crumb(s, 'FRENTE A', 'RADAR ABM', true);
-  head(s, 'Radar ABM', 'Sinais públicos viram hipóteses para os sócios decidirem.', true);
+  crumb(s, 'FRENTE A', 'ABM LEFOSSE · INTELIGÊNCIA APLICADA AOS NEGÓCIOS', true);
+  head(s, 'Radar ABM', 'Inteligência de mercado para antecipar possíveis demandas jurídicas e apoiar a avaliação das práticas.', true);
   const mx = 6.3, my = 2.65, mw = 6.13, mh = 3.7;
   rect(s, mx, my, mw, mh, CARD, '3A3A3C');
   mono(s, 'MAQUETE CONCEITUAL  ·  VISÃO DE CONTA', mx + 0.35, my + 0.3, 4.5, LIME, 7.5, 1.2);
@@ -489,7 +509,7 @@ S.radar = (s, ctx) => {
     mono(s, r[0], mx + 0.35, y + 0.13, 2, DG, 7, 1.0);
     T(s, r[1], { s: 12.5, c: 'FFFFFF', x: mx + 0.35, y: y + 0.36, w: mw - 0.7, h: 0.3 });
   });
-  const ann = [['Visão de contas', 'Carteira priorizada com contexto de empresa, setor e práticas.'], ['Sinais rastreáveis', 'Eventos relevantes com fonte, data e evidência.'], ['Hipóteses revisáveis', 'Possíveis implicações jurídicas para avaliação dos especialistas.']];
+  const ann = [['Visão de contas', 'Carteira priorizada com contexto de empresa, setor e práticas.'], ['Sinais rastreáveis', 'Eventos relevantes com fonte, data e evidência.'], ['Hipóteses para avaliação jurídica', 'Possíveis implicações para a análise dos especialistas.']];
   mono(s, 'O QUE A PRÁTICA RECEBE', X0, my + 1.05, 4, LIME, 7.5, 1.2);
   ann.forEach((a, i) => {
     const y = my + 1.4 + i * 0.73;
@@ -497,107 +517,115 @@ S.radar = (s, ctx) => {
     T(s, a[1], { s: 11, c: DG, x: X0, y: y + 0.32, w: 4.5, h: 0.35 });
     line(s, 5.65, y + 0.48, 0.65, 0, '59595A', 0.75);
   });
-  T(s, 'Nenhuma abordagem automática. A prática valida e decide.', { s: 12, c: DG, italic: true, x: X0, y: 6.5, w: 8, h: 0.3 });
+  T(s, 'Sem abordagem automática: as informações apoiam a análise interna, e a prática avalia a relevância e define os próximos passos.', { s: 11, c: DG, italic: true, x: X0, y: 6.4, w: 5.0, h: 0.5, ls: 1.15 });
 };
 
 S.poc = (s, ctx) => {
   bg(s, 'light'); chrome(s, ctx);
   crumb(s, 'FRENTE A', 'PROVA DE CONCEITO');
-  head(s, 'Prova de conceito do Radar', 'Três práticas, sócios patrocinadores e uma decisão da diretoria no mês 4.');
-  const g = [['Configurar', 'Práticas, sócios patrocinadores, teses, contas e fontes permitidas.', 'Mapa de teses e critérios'],
-    ['Experimentar', 'Amostras de dossiês e hipóteses submetidas à revisão dos especialistas.', 'Dossiês avaliáveis'],
-    ['Avaliar', 'Utilidade, verificabilidade, antecedência e esforço. Expansão decidida em conjunto.', 'Relatório e decisão']];
+  head(s, 'Prova de conceito do Radar', 'Um piloto em três práticas, com os sócios e uma avaliação conjunta ao final do quarto mês.');
+  const g = [['Configurar', 'Práticas, sócios de referência, teses, contas, fontes e conectores aprovados.', 'Mapa de teses e critérios'],
+    ['Experimentar', 'Exemplos reais avaliados pelas práticas, com registro da utilidade dos sinais e hipóteses.', 'Exemplos avaliados'],
+    ['Avaliar', 'Utilidade, verificabilidade, antecedência e esforço. Decisão conjunta sobre a continuidade.', 'Relatório e decisão conjunta']];
   g.forEach((r, i) => {
     const x = X0 + i * 3.85;
-    T(s, '0' + (i + 1), { f: H, s: 52, b: true, c: G3, x, y: 2.55, w: 1.5, h: 0.85, cs: -2.2 });
-    if (i < 2) { line(s, x + 1.45, 3.0, 2.1, 0, G3, 0.75); T(s, '→', { s: 12, c: G2, x: x + 3.42, y: 2.89, w: 0.3, h: 0.22 }); }
-    T(s, r[0], { f: H, s: 19, b: true, x, y: 3.45, w: 3.5, h: 0.35, cs: -0.4 });
-    T(s, r[1], { s: 12, c: G1, x, y: 3.88, w: 3.4, h: 0.85, ls: 1.18 });
-    mono(s, '→ ' + r[2].toUpperCase(), x, 4.8, 3.5, INK, 7.5, 1.0);
+    T(s, '0' + (i + 1), { f: H, s: 46, b: true, c: G3, x, y: 2.55, w: 1.5, h: 0.75, cs: -2 });
+    if (i < 2) { line(s, x + 1.35, 2.93, 2.2, 0, G3, 0.75); T(s, '→', { s: 12, c: G2, x: x + 3.42, y: 2.82, w: 0.3, h: 0.22 }); }
+    T(s, r[0], { f: H, s: 18, b: true, x, y: 3.35, w: 3.5, h: 0.35, cs: -0.4 });
+    T(s, r[1], { s: 11.5, c: G1, x, y: 3.76, w: 3.4, h: 0.75, ls: 1.16 });
+    mono(s, '→ ' + r[2].toUpperCase(), x, 4.6, 3.5, INK, 7.5, 1.0);
   });
-  mono(s, 'PRÁTICAS CANDIDATAS  ·  ESCOLHER 3 DE 5', X0, 5.42, 5, G1, 7.5, 1.2);
-  pills(s, ['Tributário', 'M&A e Societário', 'Mercado de Capitais', 'Energia e Infraestrutura', 'Trabalhista'], X0, 5.72, 9.0);
-  rect(s, 9.15, 5.42, 3.28, 1.2, INK);
-  T(s, '10 horas por mês dentro das 50.', { f: H, s: 12.5, b: true, c: 'FFFFFF', x: 9.4, y: 5.59, w: 2.95, h: 0.3 });
-  T(s, 'Sem custo de tecnologia durante a POC. A continuidade é uma decisão à parte.', { s: 11, c: DG, x: 9.4, y: 5.92, w: 2.9, h: 0.55, ls: 1.15 });
+  line(s, X0, 5.05, CW, 0, INK);
+  mono(s, 'PRÁTICAS CANDIDATAS  ·  ESCOLHER 3 DE 5', X0, 5.27, 5, G1, 7.5, 1.2);
+  pills(s, ['Tributário', 'M&A e Societário', 'Mercado de Capitais', 'Energia e Infraestrutura', 'Trabalhista'], X0, 5.58, 7.75);
+  const bx = 8.1, bw = XR - bx;
+  rect(s, bx, 5.25, bw, 1.6, INK);
+  mono(s, 'CUSTO E CONDIÇÕES DA POC', bx + 0.25, 5.4, 4, LIME, 7.5, 1.2);
+  [[LIME, 'Implantação sem custo adicional: ', '10h nas 50h.'],
+   ['FFFFFF', 'Compliance: ', 'aprovação prévia do uso de IA.'],
+   ['FFFFFF', 'Conectores de dados: ', 'custo próprio, à parte (A4).']].forEach((r, i) => {
+    s.addShape('ellipse', { x: bx + 0.27, y: 5.76 + i * 0.33, w: 0.07, h: 0.07, fill: { color: r[0] }, line: { type: 'none' } });
+    T(s, [run(r[1], { bold: true, color: 'FFFFFF' }), run(r[2], { color: DG })], { s: 10.5, x: bx + 0.45, y: 5.67 + i * 0.33, w: bw - 0.6, h: 0.25 });
+  });
 };
 
 S.comoA = (s, ctx) => {
   bg(s, 'light'); chrome(s, ctx);
   crumb(s, 'FRENTE A', 'MÉTODO DE ENTREGA');
-  head(s, 'Como a Frente A entra em operação', 'Quatro passos no ano, cada um com entrega, dono e critério para avançar.');
-  mono(s, 'DO DESENHO À ESCALA  ·  12 MESES', X0, 2.68, 5, G1, 7.5, 1.2);
-  const st = [['01 · JAN–FEV', 'Desenhar', 'Funil pactuado, perfil do Analista, playbook e teses do Radar.', 'Critérios aprovados pelo Comercial.'],
-    ['02 · MAR–MAI', 'Pilotar', 'Uma prática piloto, Analista em rotina e POC em revisão.', 'Registros e passagens no padrão.'],
-    ['03 · JUN–SET', 'Adotar', 'Demais práticas, plano de carteira com os sócios e Radar, se aprovado.', 'Funil em uso sem apoio diário.'],
-    ['04 · OUT–DEZ', 'Escalar', 'Conversão e cross-sell na pauta da diretoria e plano 2028.', '90% das propostas no CRM.']];
-  const hs = [0.8, 1.22, 1.64, 2.06], fills = ['E4DED8', 'CDC7C1', '59595A', INK], base = 6.6, cw = 1.86;
+  head(s, 'Como a Frente A entra em operação', 'Quatro etapas no ano, cada uma com entrega, responsável e critério para avançar.');
+  mono(s, 'DO DESENHO À EXPANSÃO  ·  12 MESES', X0, 2.68, 5, G1, 7.5, 1.2);
+  const st = [['01 · JAN–FEV', 'Desenhar', 'Funil acordado, perfil do Analista, guia de atuação e teses do Radar.', 'Critérios aprovados pelo Comercial.'],
+    ['02 · MAR–MAI', 'Testar em piloto', 'Uma prática piloto, Analista em rotina e POC em avaliação.', 'Registros e passagens no padrão.'],
+    ['03 · JUN–SET', 'Ampliar a adoção', 'Demais práticas, plano de carteira com os sócios e Radar, se aprovado.', 'Rotina comercial com autonomia da equipe.'],
+    ['04 · OUT–DEZ', 'Consolidar e expandir', 'Conversão e expansão entre práticas na pauta da diretoria; plano 2028.', '90% das propostas no CRM.']];
+  const hs = [0.82, 1.2, 1.58, 1.96], fills = ['E4DED8', 'CDC7C1', '59595A', INK], base = 6.65, cw = 1.86;
   st.forEach((k, i) => {
     const x = X0 + i * cw, top = base - hs[i], dk = i >= 2;
     rect(s, x, top, cw - 0.06, hs[i], fills[i]);
-    mono(s, 'AVANÇA QUANDO', x + 0.13, top + 0.12, cw - 0.3, dk ? LIME : G1, 6.5, 0.9);
-    T(s, k[3], { s: 9.5, b: true, c: dk ? 'FFFFFF' : INK, x: x + 0.13, y: top + 0.32, w: cw - 0.32, h: 0.42, ls: 1.08 });
-    mono(s, k[0], x, top - 1.42, cw, G1, 7.5, 1.0);
-    T(s, k[1], { f: H, s: 18, b: true, x, y: top - 1.2, w: cw - 0.1, h: 0.34, cs: -0.4 });
-    T(s, k[2], { s: 10.5, c: G1, x, y: top - 0.82, w: cw - 0.15, h: 0.75, ls: 1.12 });
+    mono(s, 'CRITÉRIO DE AVANÇO', x + 0.13, top + 0.12, cw - 0.3, dk ? LIME : G1, 6.5, 0.8);
+    T(s, k[3], { s: 9.5, b: true, c: dk ? 'FFFFFF' : INK, x: x + 0.13, y: top + 0.32, w: cw - 0.3, h: 0.45, ls: 1.08 });
+    mono(s, k[0], x, top - 1.6, cw, G1, 7.5, 1.0);
+    T(s, k[1], { f: H, s: 15, b: true, x, y: top - 1.4, w: cw - 0.12, h: 0.5, cs: -0.3, ls: 0.98, v: 'top' });
+    T(s, k[2], { s: 10, c: G1, x, y: top - 0.86, w: cw - 0.15, h: 0.78, ls: 1.1 });
   });
   const px = 8.75, py = 2.68, pw = 3.68, ph = 3.92;
   rect(s, px, py, pw, ph, INK);
   mono(s, 'RITMO DA FRENTE A', px + 0.3, py + 0.28, 3, LIME, 7.5, 1.2);
-  const r = [['Semanal', 'Pipeline com Analista e BD: o que entrou, avançou ou travou.'],
-    ['Mensal', 'Carteira com os sócios patrocinadores: hipóteses de cross-sell e encaminhamentos.'],
-    ['Trimestral', 'Diretoria: conversão por etapa, cross-sell e decisão do próximo ciclo.']];
+  const r = [['Semanal', 'Pipeline com Analista e BD: novidades, evolução e pontos de atenção.'],
+    ['Mensal', 'Carteira com os sócios de referência e oportunidades entre práticas.'],
+    ['Trimestral', 'Diretoria: conversão por etapa e prioridades do próximo ciclo.']];
   r.forEach((k, i) => {
     const y = py + 0.62 + i * 0.86;
     line(s, px + 0.3, y, pw - 0.6, 0, '3A3A3C');
     T(s, k[0], { f: H, s: 14, b: true, c: 'FFFFFF', x: px + 0.3, y: y + 0.1, w: pw - 0.6, h: 0.28 });
-    T(s, k[1], { s: 10.5, c: DG, x: px + 0.3, y: y + 0.38, w: pw - 0.6, h: 0.45, ls: 1.1 });
+    T(s, k[1], { s: 10, c: DG, x: px + 0.3, y: y + 0.38, w: pw - 0.6, h: 0.42, ls: 1.1 });
   });
   mono(s, 'QUEM FAZ', px + 0.3, py + 3.25, 3, LIME, 7, 1.0);
-  T(s, 'Velora desenha e orienta · Gerência Comercial decide · Analista opera', { s: 10, c: 'FFFFFF', x: px + 0.3, y: py + 3.45, w: pw - 0.6, h: 0.4 });
+  T(s, 'Velora desenha e orienta · Gerência Comercial decide · Analista conduz a rotina', { s: 10, c: 'FFFFFF', x: px + 0.3, y: py + 3.45, w: pw - 0.6, h: 0.4 });
 };
 
 S.growth = (s, ctx) => {
   bg(s, 'light'); chrome(s, ctx);
-  crumb(s, 'FRENTE B', 'GROWTH COMO SISTEMA');
-  head(s, 'Frente B · Growth e marketing digital', 'Quatro capacidades em ciclos contínuos de teste, a partir de pontos de partida já medidos.');
-  s.addImage({ path: A + 'growth.jpg', x: X0, y: 2.65, w: 3.6, h: 3.4 });
-  const r = [['Descoberta', 'SEO, busca com IA, Radar e redes levando ao site.', '1,3%', 'CTR orgânico hoje'],
-    ['Conversão', 'Experimentos em páginas de sócios, artigos e newsletter.', '4,2%', 'conversão da newsletter hoje'],
-    ['Relacionamento', 'Lead scoring, NPS e automações na jornada.', '20 mil', 'assinantes no LinkedIn fora do CRM'],
-    ['Mensuração', 'Data layer e painel de contribuição por canal.', '41%', 'dos acessos sem origem hoje']];
+  crumb(s, 'FRENTE B', 'CRESCIMENTO E EFICIÊNCIA');
+  head(s, 'Digital Marketing & Growth', 'Quatro áreas de atuação, orientadas pelos indicadores do diagnóstico e por testes contínuos.');
+  s.addImage({ path: A + 'growth.jpg', x: X0, y: 2.65, w: 3.6, h: 3.5 });
+  const r = [['Visibilidade e aquisição', 'SEO, busca com IA, Radar Lefosse e redes levando ao site.', '1,3%', 'CTR orgânico hoje', 'P05  ·  5 MELHORIAS NOS CANAIS'],
+    ['Conversão', 'Experimentos em páginas de sócios, artigos e newsletter.', '4,2%', 'conversão da newsletter hoje', '7 EXPERIMENTOS DE CRO'],
+    ['Relacionamento', 'Qualificação de contatos, NPS e automações na jornada.', '20 mil', 'assinantes no LinkedIn fora do CRM', 'P06  ·  P08  ·  4 MELHORIAS'],
+    ['Mensuração', 'Camada de dados e painel de contribuição por canal.', '41%', 'dos acessos sem origem hoje', 'P02  ·  CAMADA DE DADOS E TAGUEAMENTO']];
   r.forEach((k, i) => {
-    const y = 2.65 + i * 0.85;
+    const y = 2.65 + i * 0.89;
     line(s, 4.95, y, 7.48, 0, i === 0 ? INK : LINE);
-    mono(s, '0' + (i + 1), 4.95, y + 0.24, 0.4, G1, 8, 0.8);
-    T(s, k[0], { f: H, s: 16, b: true, x: 5.4, y: y + 0.15, w: 3, h: 0.3, cs: -0.2 });
-    T(s, k[1], { s: 11, c: G1, x: 5.4, y: y + 0.46, w: 4.4, h: 0.3 });
+    mono(s, '0' + (i + 1), 4.95, y + 0.2, 0.4, G1, 8, 0.8);
+    T(s, k[0], { f: H, s: 16, b: true, x: 5.4, y: y + 0.11, w: 3.6, h: 0.3, cs: -0.2 });
+    T(s, k[1], { s: 11, c: G1, x: 5.4, y: y + 0.41, w: 4.4, h: 0.25 });
+    T(s, [run('DISCOVERY  ', { color: G2 }), run(k[4], { color: INK, bold: true })], { f: M, s: 7, x: 5.4, y: y + 0.66, w: 4.4, h: 0.16, cs: 0.8 });
     T(s, k[2], { f: H, s: 22, b: true, x: 9.9, y: y + 0.1, w: 2.53, h: 0.4, a: 'right', cs: -0.6 });
     T(s, k[3], { s: 9.5, c: G1, x: 9.6, y: y + 0.5, w: 2.83, h: 0.25, a: 'right' });
   });
-  rect(s, X0, 6.2, CW, 0.55, INK);
-  mono(s, 'COMO ENTREGAMOS', X0 + 0.3, 6.39, 2, LIME, 7.5, 1.2);
-  T(s, [run('Revisar  →  formular hipótese  →  operacionalizar  →  inspecionar', { bold: true, color: 'FFFFFF' }), run('     detalhe no slide ' + ctx.ref.comoB, { color: DG })],
-    { s: 12, x: 3.0, y: 6.35, w: 9.3, h: 0.28 });
+  rect(s, X0, 6.3, CW, 0.55, INK);
+  mono(s, 'COMO ENTREGAMOS', X0 + 0.3, 6.49, 2, LIME, 7.5, 1.2);
+  T(s, [run('Analisar dados  →  definir hipóteses  →  implementar testes  →  avaliar resultados', { bold: true, color: 'FFFFFF' }), run('     slide ' + ctx.ref.comoB, { color: DG })],
+    { s: 12, x: 3.0, y: 6.45, w: 9.3, h: 0.28 });
 };
 
 S.descoberta = (s, ctx) => {
   bg(s, 'dark'); chrome(s, ctx, true);
-  crumb(s, 'FRENTE B', 'DESCOBERTA', true);
+  crumb(s, 'FRENTE B', 'VISIBILIDADE E AQUISIÇÃO', true);
   if (ctx.exec) refChip(s, ctx, 'descoberta', true); else chip(s, 'DIAGNÓSTICO 2026', '· P. 43 A 60', true);
-  head(s, 'A visibilidade da Lefosse passa a gerar contatos.', 'O Google já entrega R$ 527 mil por ano em mídia equivalente; 2027 converte essa atenção.', true);
+  head(s, 'Da visibilidade digital às oportunidades de contato', 'O Google já representa R$ 527 mil por ano em mídia equivalente estimada. Há espaço para ampliar.', true);
   rect(s, X0, 2.68, 5.0, 1.7, '141415', '3A3A3C');
-  mono(s, 'HOJE · MÍDIA EQUIVALENTE POR ANO', X0 + 0.3, 2.92, 4.5, DG, 7.5, 1.1);
+  mono(s, 'HOJE · MÍDIA EQUIVALENTE ESTIMADA POR ANO', X0 + 0.3, 2.92, 4.5, DG, 7.5, 1.1);
   T(s, 'R$ 527 mil', { f: H, s: 40, b: true, c: 'FFFFFF', x: X0 + 0.3, y: 3.18, w: 4.5, h: 0.75, cs: -1.2 });
-  T(s, 'o que a firma pagaria em mídia pela mesma presença.', { s: 11.5, c: DG, x: X0 + 0.3, y: 3.94, w: 4.5, h: 0.3 });
+  T(s, 'o que custaria em mídia a mesma presença orgânica.', { s: 11.5, c: DG, x: X0 + 0.3, y: 3.94, w: 4.5, h: 0.3 });
   T(s, '→', { s: 26, c: LIME, x: 6.18, y: 3.2, w: 0.6, h: 0.5, a: 'center' });
   rect(s, 6.95, 2.68, 5.48, 1.7, '141415', LIME, 1);
-  mono(s, 'DIREÇÃO 2027 · POTENCIAL POR ANO', 7.25, 2.92, 4.5, LIME, 7.5, 1.1);
+  mono(s, 'DIREÇÃO 2027 · POTENCIAL ESTIMADO POR ANO', 7.25, 2.92, 4.9, LIME, 7.5, 1.1);
   T(s, 'R$ 1,0 milhão', { f: H, s: 40, b: true, c: LIME, x: 7.25, y: 3.18, w: 5, h: 0.75, cs: -1.2 });
-  T(s, 'convertendo a demanda que já existe, sem comprar cliques.', { s: 11.5, c: DG, x: 7.25, y: 3.94, w: 5, h: 0.3 });
+  T(s, 'em mídia equivalente, ampliando a demanda que já existe.', { s: 11.5, c: DG, x: 7.25, y: 3.94, w: 5, h: 0.3 });
   const w = [['Radar Lefosse', 'Títulos orientados a impacto e arquitetura de temas.', '1,1 milhão de impressões no trimestre'],
-    ['Sócios na vitrine', 'Páginas de sócio prontas para quem busca pelo nome.', '25.894 buscas por uma única sócia'],
-    ['Busca com IA', 'FAQ, schema, conteúdo em inglês e prêmios legíveis por máquina.', '14,6% das impressões já em respostas de IA']];
+    ['Visibilidade dos sócios', 'Páginas que facilitam o acesso de quem já busca pelos sócios.', '25.894 buscas por uma única sócia'],
+    ['Busca com IA', 'FAQ, schema, conteúdo em inglês e prêmios organizados para buscadores e IA.', '14,6% das impressões já em respostas de IA']];
   w.forEach((k, i) => {
     const x = X0 + i * (CW / 3);
     line(s, x, 4.85, CW / 3 - 0.35, 0, DL);
@@ -611,14 +639,14 @@ S.mensuracao = (s, ctx) => {
   bg(s, 'light'); chrome(s, ctx);
   crumb(s, 'FRENTE B', 'MENSURAÇÃO');
   refChip(s, ctx, 'mensuracao');
-  head(s, 'Painel de contribuição', 'Um painel mensal mostra à diretoria a contribuição de cada canal.');
+  head(s, 'Painel de contribuição', 'Uma visão mensal da participação dos canais na geração de oportunidades e mandatos.');
   T(s, 'Junto com o funil da Frente A, o painel liga canal, oportunidade e mandato.', { f: H, s: 18, b: true, x: X0, y: 2.7, w: 4.6, h: 1.0, ls: 1.08, cs: -0.3 });
   mono(s, 'O TRABALHO', X0, 3.95, 3, G1, 7.5, 1.2);
   ['Auditoria de coleta', 'Origem e parâmetros', 'Taxonomia de eventos', 'Estrutura de tags', 'Integração com o CRM'].forEach((t, i) => {
     T(s, t, { s: 12, x: X0, y: 4.22 + i * 0.3, w: 4.4, h: 0.26 });
   });
   rect(s, X0, 5.9, 4.6, 0.72, LIME);
-  T(s, 'É a ferramenta com que o marketing apresenta a sua contribuição ao comitê.', { f: H, s: 13, b: true, x: X0 + 0.15, y: 5.9, w: 4.3, h: 0.72, v: 'middle', ls: 1.1 });
+  T(s, 'Uma referência comum para Marketing e diretoria acompanharem a contribuição dos canais.', { f: H, s: 12.5, b: true, x: X0 + 0.18, y: 5.9, w: 4.25, h: 0.72, v: 'middle', ls: 1.1 });
   const px = 6.15, py = 2.68, pw = 6.28, ph = 3.94;
   rect(s, px, py, pw, ph, INK);
   mono(s, 'CONTRIBUIÇÃO POR CANAL  ·  ILUSTRATIVO', px + 0.35, py + 0.3, 5, LIME, 7.5, 1.1);
@@ -632,68 +660,71 @@ S.mensuracao = (s, ctx) => {
     rect(s, px + 2.55, y + 0.1, 1.7 * c[1], 0.2, '6E6C6B');
     rect(s, px + 4.45, y + 0.1, 1.5 * c[2], 0.2, i === 4 ? LIME : 'CFCBC7');
   });
-  T(s, 'Valores ilustrativos. Os dados reais entram a partir do baseline.', { s: 10, c: DG, italic: true, x: px + 0.35, y: py + ph - 0.42, w: 5.5, h: 0.25 });
+  T(s, 'Valores ilustrativos. Os dados reais entram a partir da referência inicial.', { s: 10, c: DG, italic: true, x: px + 0.35, y: py + ph - 0.42, w: 5.6, h: 0.25 });
 };
 
 S.comoB = (s, ctx) => {
   bg(s, 'light'); chrome(s, ctx);
   crumb(s, 'FRENTE B', 'MÉTODO DE ENTREGA');
-  head(s, 'Como a Frente B entrega', 'Um ciclo de teste a cada duas ou três semanas, com hipótese, métrica e decisão registradas.');
+  head(s, 'Ciclos de melhoria e experimentação', 'A cada duas ou três semanas, priorizamos uma hipótese, acompanhamos o teste e avaliamos o resultado.');
   mono(s, 'UM CICLO  ·  DUAS A TRÊS SEMANAS', X0, 2.68, 5, G1, 7.5, 1.2);
-  mono(s, 'EXEMPLO DO BACKLOG  ·  NEWSLETTER', 7.43, 2.68, 5, G1, 7.5, 1.2, 'right');
-  const seg = [[2.5, 'Revisar', '≈ 2 DIAS', INK, 'FFFFFF', 'Ler os dados e o painel.', 'Hoje a newsletter converte 4,2% das visitas.'],
-    [2.5, 'Hipótese', '≈ 2 DIAS', '59595A', 'FFFFFF', 'Uma mudança, uma meta.', '3 campos em vez de 9 levam a até 9,9%.'],
-    [5, 'Operacionalizar', '≈ 6 DIAS', 'CDC7C1', INK, 'Implementação, QA e teste no ar.', 'Novo formulário em teste A/B, com o time de site e TI.'],
-    [3, 'Inspecionar', '≈ 3 DIAS', LIME, INK, 'Resultado lido e decisão registrada.', 'Escalar, ajustar ou descartar, e o próximo teste entra.']];
+  mono(s, 'EXEMPLO  ·  NEWSLETTER', 7.43, 2.68, 5, G1, 7.5, 1.2, 'right');
+  const seg = [[2.6, 'Analisar', '≈ 2 DIAS', INK, 'FFFFFF', 'Leitura dos dados e do painel.', 'Hoje a newsletter converte 4,2% das visitas.'],
+    [3.0, 'Definir hipótese', '≈ 2 DIAS', '59595A', 'FFFFFF', 'Uma mudança e uma meta por teste.', 'Testar se reduzir de 9 para 3 campos eleva a conversão, com potencial de até 9,9%.'],
+    [4.4, 'Implementar', '≈ 6 DIAS', 'CDC7C1', INK, 'Implementação, validação de qualidade e teste no ar.', 'Novo formulário em teste A/B, com as equipes de site e TI.'],
+    [3, 'Avaliar', '≈ 3 DIAS', LIME, INK, 'Resultado avaliado e decisão registrada.', 'Ampliar, ajustar ou encerrar o teste; o próximo entra na fila.']];
   const tot = 13; let x = X0;
   seg.forEach(g => {
     const w = CW * g[0] / tot;
     rect(s, x, 2.98, w - 0.04, 0.62, g[3]);
     T(s, g[1], { f: H, s: 13, b: true, c: g[4], x: x + 0.14, y: 3.05, w: w - 0.25, h: 0.26 });
     mono(s, g[2], x + 0.14, 3.33, w - 0.25, g[4] === INK ? G1 : DG, 6.5, 0.9);
-    line(s, x, 3.75, 0, 1.2, LINE);
-    T(s, g[5], { s: 11.5, b: true, x: x + 0.14, y: 3.8, w: w - 0.3, h: 0.5, ls: 1.1 });
-    T(s, [run('Ex.: ', { bold: true, color: INK }), run(g[6], { color: G1 })], { s: 10.5, x: x + 0.14, y: 4.4, w: w - 0.3, h: 0.7, ls: 1.12 });
+    line(s, x, 3.75, 0, 1.25, LINE);
+    T(s, g[5], { s: 11, b: true, x: x + 0.14, y: 3.8, w: w - 0.3, h: 0.5, ls: 1.1 });
+    T(s, [run('Ex.: ', { bold: true, color: INK }), run(g[6], { color: G1 })], { s: 10, x: x + 0.14, y: 4.36, w: w - 0.3, h: 0.68, ls: 1.12 });
     x += w;
   });
-  line(s, X0, 5.18, CW, 0, INK);
-  mono(s, 'BACKLOG INICIAL  ·  PRIMEIROS CICLOS', X0, 5.38, 5, G1, 7.5, 1.2);
-  T(s, [run('≈ 15 ciclos ', { bold: true, color: INK }), run('em 2027', { color: G1 })], { f: H, s: 14, x: 9.43, y: 5.33, w: 3.0, h: 0.3, a: 'right' });
-  pills(s, ['Newsletter com 3 campos', 'Convite ao fim dos artigos', 'Contato do sócio centralizado', 'Páginas de sócio', 'Títulos do Radar', 'FAQ e schema para IA', 'Lead scoring → Analista'], X0, 5.7, XR);
+  line(s, X0, 5.2, CW, 0, INK);
+  mono(s, 'PRIMEIROS TESTES PREVISTOS  ·  EXPERIMENTOS E MELHORIAS DO DISCOVERY', X0, 5.4, 7, G1, 7.5, 1.2);
+  T(s, [run('≈ 15 ciclos ', { bold: true, color: INK }), run('estimados em 2027', { color: G1 })], { f: H, s: 14, x: 8.43, y: 5.35, w: 4.0, h: 0.3, a: 'right' });
+  pills(s, ['Newsletter com 3 campos', 'Newsletter após a introdução', 'Convite ao fim dos artigos', 'Contato do sócio centralizado', 'Banner de assinatura', 'Links e QR code nos canais', 'Automação de e-mails'], X0, 5.72, XR);
 };
 
 S.portfolio = (s, ctx) => {
   bg(s, 'light'); chrome(s, ctx);
-  crumb(s, 'FRENTE C', 'PORTFÓLIO');
+  crumb(s, 'FRENTE C', 'STRATEGIC IMPLEMENTATION & GOVERNANCE  ·  EXECUÇÃO E CONTINUIDADE');
   if (ctx.exec) refChip(s, ctx, 'portfolio'); else chip(s, 'DIAGNÓSTICO 2026', '· P. 83 A 85');
-  head(s, 'Portfólio de projetos', 'Os oito projetos do diagnóstico, organizados em três ondas de implantação.');
-  const waves = [['ONDA 1', 'Fundação', 'com compromisso e data', [['P01', 'Analista de Pipeline', 'A'], ['P02', 'Data layer e tagueamento', 'B'], ['P05', 'SEO e busca com IA', 'B']]],
-    ['ONDA 2', 'Pilotos', 'em uma prática, com gate de aceite', [['P03', 'Lead score via IA', 'A'], ['P07', 'Lead via WhatsApp', 'A'], ['P06', 'NPS', 'B'], ['P08', 'Lead scoring', 'B']]],
-    ['ONDA 3', 'Expansão', 'do que for aprovado', [['P04', 'Enriquecimento via IA', 'A·B'], ['', 'Escala dos pilotos aprovados', '']]]];
+  head(s, 'Portfólio de projetos', 'Os oito projetos do Discovery em três ondas. Experimentos e melhorias seguem nos ciclos da Frente B.');
+  const waves = [['ONDA 1', 'Estruturação inicial', 'prioridades e prazos definidos', [['P01', 'Analista de Pipeline', 'A', 'Pré-venda e registro no CRM'], ['P02', 'Camada de dados e tags', 'B', 'Coleta, eventos, GA4 e CRM'], ['P05', 'SEO e busca com IA', 'B', 'Tráfego qualificado e presença em IA']]],
+    ['ONDA 2', 'Pilotos', 'em uma prática, com critérios de validação', [['P03', 'Lead score via IA', 'A', 'Classificação ABC na entrada, com dossiê'], ['P07', 'Lead via WhatsApp', 'A', 'Dossiê da oportunidade via Dynamics 365'], ['P06', 'NPS', 'B', 'Duas perguntas ao encerrar o caso'], ['P08', 'Lead scoring', 'B', 'Sinais somados por conta, com alerta']]],
+    ['ONDA 3', 'Expansão', 'ampliação dos pilotos aprovados', [['P04', 'Enriquecimento via IA', 'A·B', 'Dados públicos antes da classificação'], ['', 'Ampliação dos pilotos aprovados', '', 'Conforme a avaliação de cada piloto']]]];
   const w = CW / 3;
   waves.forEach((wv, i) => {
     const x = X0 + i * w, pw = w - 0.35;
-    if (i === 0) rect(s, x - 0.15, 2.62, pw + 0.3, 3.7, TINT);
-    mono(s, wv[0], x, 2.78, 2, G1, 7.5, 1.2);
-    T(s, wv[1], { f: H, s: 26, b: true, x, y: 3.0, w: pw, h: 0.5, cs: -0.8 });
-    T(s, wv[2], { s: 11, c: G1, italic: true, x, y: 3.5, w: pw, h: 0.25 });
+    if (i === 0) rect(s, x - 0.15, 2.66, pw + 0.3, 3.5, TINT);
+    mono(s, wv[0], x, 2.8, 2, G1, 7.5, 1.2);
+    T(s, wv[1], { f: H, s: 21, b: true, x, y: 3.0, w: pw, h: 0.4, cs: -0.6 });
+    T(s, wv[2], { s: 10.5, c: G1, italic: true, x, y: 3.42, w: pw, h: 0.25 });
     wv[3].forEach((p, j) => {
-      const y = 3.95 + j * 0.56;
+      const y = 3.78 + j * 0.59;
       line(s, x, y, pw, 0, i === 0 ? G3 : LINE);
-      if (p[0]) { rect(s, x, y + 0.13, 0.5, 0.28, INK); T(s, p[0], { f: M, s: 8, b: true, c: 'FFFFFF', x, y: y + 0.18, w: 0.5, h: 0.18, a: 'center' }); }
-      T(s, p[1], { s: 12.5, b: true, x: x + (p[0] ? 0.65 : 0), y: y + 0.14, w: pw - 1.2, h: 0.28 });
-      if (p[2]) mono(s, p[2], x + pw - 0.5, y + 0.19, 0.5, G1, 7.5, 0.8);
+      if (p[0]) { rect(s, x, y + 0.12, 0.5, 0.26, INK); T(s, p[0], { f: M, s: 8, b: true, c: 'FFFFFF', x, y: y + 0.16, w: 0.5, h: 0.18, a: 'center' }); }
+      const tx = x + (p[0] ? 0.65 : 0);
+      T(s, p[1], { s: 11.5, b: true, x: tx, y: y + 0.1, w: pw - (tx - x) - 0.3, h: 0.24 });
+      T(s, p[3], { s: 9.5, c: G1, x: tx, y: y + 0.33, w: pw - (tx - x) - 0.1, h: 0.2 });
+      if (p[2]) mono(s, p[2], x + pw - 0.35, y + 0.15, 0.35, G1, 7, 0.6, 'right');
     });
   });
-  line(s, X0, 6.48, CW, 0, INK);
-  T(s, [run('Em paralelo: ', { bold: true, color: INK }), run('experimentos de conversão e otimizações de canais rodam dentro de Growth, sem virar projeto formal.', { color: G1 })],
-    { s: 12.5, x: X0, y: 6.6, w: CW, h: 0.28 });
+  rect(s, X0, 6.28, CW, 0.6, INK);
+  mono(s, 'DENTRO DOS HONORÁRIOS', X0 + 0.28, 6.5, 2.5, LIME, 7.5, 1.2);
+  T(s, [run('A Velora atua nos oito projetos como parte do trabalho mensal. ', { bold: true, color: 'FFFFFF' }), run('Orçamento à parte só para parceiros, terceiros e ferramentas.', { color: DG })],
+    { s: 11.5, x: 3.08, y: 6.28, w: 9.2, h: 0.6, v: 'middle' });
 };
 
 S.comoC = (s, ctx) => {
   bg(s, 'light'); chrome(s, ctx);
   crumb(s, 'FRENTE C', 'MÉTODO DE ENTREGA');
-  head(s, 'Como um projeto sai do papel', 'Cada projeto passa por quatro portões, com um dono claro em cada lado.');
+  head(s, 'Implantação e acompanhamento dos projetos', 'Quatro etapas, com responsabilidades complementares entre Velora, Lefosse e equipe técnica.');
   const lx = 3.0, cw = (XR - lx) / 4;
   const stg = ['Especificar', 'Implementar', 'Validar', 'Ativar'];
   stg.forEach((n, i) => {
@@ -703,9 +734,9 @@ S.comoC = (s, ctx) => {
     s.addShape('diamond', { x: x + cw - 0.13, y: 3.2, w: 0.2, h: 0.2, fill: { color: LIME }, line: { color: INK, width: 0.75 } });
   });
   line(s, X0, 3.3, XR - X0 - 0.12, 0, INK, 1);
-  mono(s, '◆ PORTÃO = ACEITE', X0, 3.02, 2, G1, 6.5, 0.9);
-  const lanes = [['VELORA', ['Inventário, taxonomia e requisito.', 'Coordena e acompanha.', 'QA de cobertura e eventos.', 'Leitura e recomendações.']],
-    ['LEFOSSE', ['Valida escopo e prioridade.', 'Mobiliza áreas e aprova custos.', 'Dá o aceite institucional.', 'Usa os dados nas decisões.']],
+  mono(s, '◆ CONCLUSÃO DA ETAPA', X0, 3.02, 2, G1, 6.5, 0.9);
+  const lanes = [['VELORA', ['Inventário, taxonomia e requisitos.', 'Coordena e acompanha.', 'Valida cobertura e qualidade dos eventos.', 'Leitura e recomendações.']],
+    ['LEFOSSE', ['Valida escopo e prioridade.', 'Mobiliza áreas e aprova orçamentos externos.', 'Valida a entrega.', 'Usa os dados nas decisões.']],
     ['TI OU FORNECEDOR', ['Valida a arquitetura.', 'Executa as alterações técnicas.', 'Corrige divergências.', 'Mantém a implementação.']]];
   lanes.forEach((l, j) => {
     const y = 3.48 + j * 0.72;
@@ -719,26 +750,26 @@ S.comoC = (s, ctx) => {
   });
   const by = 3.48 + 3 * 0.72 + 0.06;
   rect(s, X0, by, CW, 0.66, INK);
-  mono(s, 'PRONTO QUANDO', X0 + 0.15, by + 0.25, 1.9, LIME, 7.5, 1.0);
+  mono(s, 'CONCLUÍDO QUANDO', X0 + 0.15, by + 0.25, 1.9, LIME, 7.5, 1.0);
   ['Escopo aprovado.', 'Eventos publicados.', 'Evidência de qualidade.', 'Responsáveis usando os dados.'].forEach((t, i) => {
     T(s, t, { s: 11, b: true, c: 'FFFFFF', x: lx + i * cw + 0.3, y: by + 0.12, w: cw - 0.4, h: 0.42, v: 'middle' });
   });
-  T(s, 'Exemplo: data layer (P02). Growth define a solução, Projetos coordena e TI executa, dentro das 15 horas mensais protegidas.',
-    { s: 10.5, c: G1, italic: true, x: X0, y: 6.5, w: CW, h: 0.28 });
+  T(s, [run('Exemplo: camada de dados (P02). ', { bold: true, color: INK }), run('Growth define, Projetos coordena e TI executa. As 15h cobrem a atuação da Velora; o desenvolvimento por terceiros é orçado à parte.', { color: G1 })],
+    { s: 10, x: X0, y: 6.5, w: CW, h: 0.25 });
 };
 
 S.cronograma = (s, ctx) => {
   bg(s, 'light'); chrome(s, ctx);
   crumb(s, cc(ctx), 'CRONOGRAMA');
-  head(s, 'Cronograma 2027', 'Doze meses, com uma decisão da diretoria a cada trimestre.');
+  head(s, 'Cronograma 2027', 'Uma sequência de implantação ao longo do ano, com revisões trimestrais de prioridades e resultados.');
   const mo = ['JAN', 'FEV', 'MAR', 'ABR', 'MAI', 'JUN', 'JUL', 'AGO', 'SET', 'OUT', 'NOV', 'DEZ'];
   const gx = 4.2, gw = XR - gx, cw = gw / 12;
   mo.forEach((m, i) => mono(s, m, gx + i * cw, 2.65, cw, G1, 7.5, 0.8));
-  const rows = [['A · Funil e Analista', 'P01', [[0, 2, 'Desenho', 1], [2, 5, 'Piloto', 0], [5, 12, 'Adoção e escala', 0]]],
-    ['A · Radar ABM', 'POC', [[0, 3, 'POC', 1], [3, 4, 'Gate', 2], [4, 12, 'Continuidade, se aprovada', 0]]],
-    ['B · Descoberta e conversão', 'P05', [[0, 2, 'Baseline', 1], [2, 12, 'Ciclos de teste contínuos', 0]]],
-    ['B · Relacionamento e dados', 'P02 P06 P08', [[0, 3, 'Desenho', 1], [3, 6, 'Pilotos', 0], [6, 12, 'Evolução', 0]]],
-    ['C · Portfólio', 'P01 a P08', [[0, 3, 'Fundação', 1], [3, 6, 'Pilotos', 0], [6, 12, 'Expansão', 0]]]];
+  const rows = [['A · Funil e Analista', 'P01 · P03 · P07', [[0, 2, 'Desenho', 1], [2, 5, 'Piloto', 0], [5, 12, 'Adoção e expansão', 0]]],
+    ['A · Radar ABM', 'POC', [[0, 3, 'POC', 1], [3, 4, 'Decisão', 2], [4, 12, 'Continuidade, se aprovada', 0]]],
+    ['B · Visibilidade e conversão', 'P05 · EXPERIMENTOS', [[0, 2, 'Referência inicial', 1], [2, 12, 'Ciclos de teste contínuos', 0]]],
+    ['B · Relacionamento e dados', 'P02 · P06 · P08', [[0, 3, 'Desenho', 1], [3, 6, 'Pilotos', 0], [6, 12, 'Evolução', 0]]],
+    ['C · Portfólio', 'P01 A P08', [[0, 3, 'Estruturação inicial', 1], [3, 6, 'Pilotos', 0], [6, 12, 'Expansão', 0]]]];
   rows.forEach((r, i) => {
     const y = 2.92 + i * 0.64;
     line(s, X0, y + 0.58, CW, 0, LINE);
@@ -747,26 +778,26 @@ S.cronograma = (s, ctx) => {
     r[2].forEach(b => {
       const fill = b[3] === 1 ? INK : b[3] === 2 ? LIME : 'E4DED8';
       rect(s, gx + b[0] * cw + 0.03, y + 0.09, (b[1] - b[0]) * cw - 0.06, 0.4, fill);
-      T(s, b[2], { s: 10, b: true, c: b[3] === 1 ? 'FFFFFF' : INK, x: gx + b[0] * cw + 0.03, y: y + 0.18, w: (b[1] - b[0]) * cw - 0.06, h: 0.22, a: 'center' });
+      T(s, b[2], { s: 9.5, b: true, c: b[3] === 1 ? 'FFFFFF' : INK, x: gx + b[0] * cw + 0.03, y: y + 0.09, w: (b[1] - b[0]) * cw - 0.06, h: 0.4, a: 'center', v: 'middle' });
     });
   });
   const gy = 2.92 + 5 * 0.64 + 0.15;
-  mono(s, 'DECISÕES DA DIRETORIA', X0, gy + 0.1, 3, G1, 7.5, 1.2);
+  mono(s, 'REVISÕES TRIMESTRAIS', X0, gy + 0.1, 3, G1, 7.5, 1.2);
   [3, 6, 9, 12].forEach((m, i) => {
     const x = gx + m * cw - cw * 0.85;
     rect(s, x, gy, cw * 0.8, 0.38, LIME);
     T(s, 'Q' + (i + 1), { f: H, s: 12, b: true, x, y: gy + 0.08, w: cw * 0.8, h: 0.22, a: 'center' });
   });
-  T(s, 'Sequência indicativa a partir do kickoff em janeiro de 2027.', { s: 10, c: G1, italic: true, x: X0, y: gy + 0.38, w: 3.1, h: 0.4 });
+  T(s, 'Sequência indicativa a partir de janeiro.', { s: 10, c: G1, italic: true, x: X0, y: gy + 0.38, w: 3.0, h: 0.22 });
 };
 
 S.equipe = (s, ctx) => {
   bg(s, 'light'); chrome(s, ctx);
   crumb(s, cc(ctx), 'EQUIPE E GOVERNANÇA');
   head(s, 'Equipe e governança', 'Um trabalho conjunto, com responsabilidades claras dos dois lados.');
-  const cols = [['VELORA', 'Estratégia e execução', [['Bernardo Costa', 'Estratégia, inteligência de mercado e coordenação.'], ['Everton Henke', 'Growth, dados e experimentação.'], ['Leonardo Wartha', 'RevOps e ramp-up do Analista.'], ['Stephanie [sobrenome]', 'Gestão do projeto.']]],
-    ['LEFOSSE', 'Patrocínio e decisão', [['Camila [sobrenome]', 'Patrocínio da diretoria.'], ['Daniela [sobrenome]', 'Coordenação de Marketing.'], ['[Nome] · Gerência Comercial', 'Funil, Analista e práticas.'], ['Dados e TI', 'Arquitetura e implantação técnica.']]],
-    ['GOVERNANÇA', 'Ritos de acompanhamento', [['Semanal · 45 minutos', 'Prioridades, horas do mês e decisões.'], ['Até 4h · primeira resposta', 'Em horário útil.'], ['Mensal · diretoria', 'Resultados, painel e achados.'], ['Trimestral · revisão de rota', 'Estratégia, metas e próximo ciclo.']]]];
+  const cols = [['VELORA', 'Estratégia e execução', [['Bernardo Costa', 'Estratégia, inteligência de mercado e coordenação.'], ['Everton Henke', 'Growth, dados e experimentação.'], ['Leonardo Wartha', 'RevOps e desenvolvimento inicial do Analista.'], ['Stephanie', 'Gestão do projeto.']]],
+    ['LEFOSSE', 'Liderança e decisões', [['Camila', 'Diretoria e decisões estratégicas.'], ['Daniela', 'Coordenação de Marketing.'], ['Gerência Comercial', 'Funil, Analista e práticas.'], ['Dados e TI', 'Arquitetura e implantação técnica.']]],
+    ['GOVERNANÇA', 'Rotina de acompanhamento', [['Semanal · 45 minutos', 'Prioridades, horas do mês e decisões.'], ['Até 4h · primeira resposta', 'Em horário útil; não é prazo de resolução.'], ['Mensal · diretoria', 'Resultados, painel e achados.'], ['Trimestral · revisão de rota', 'Prioridades, metas e próximo ciclo.']]]];
   const w = CW / 3;
   cols.forEach((c, i) => {
     const x = X0 + i * w, pw = w - 0.45;
@@ -785,11 +816,11 @@ S.equipe = (s, ctx) => {
 
 S.conta = (s, ctx) => {
   bg(s, 'foco'); chrome(s, ctx, true);
-  crumb(s, cc(ctx), 'A CONTA', true);
-  if (ctx.exec) chip(s, 'COMPLETA', '· SLIDE ' + ctx.ref.conta + ' E APÊNDICE A3', true); else chip(s, 'APÊNDICE', 'A3 · A CONTA EM DETALHE', true);
-  head(s, '[N] clientes que passam a uma segunda prática pagam o ano.', 'Em mediana, a segunda prática acrescenta 282 horas por cliente por ano.', true, { w: 7.6, two: true });
-  T(s, 'Um cliente passa de 119 para 401 horas por ano quando contrata uma segunda prática. Com a hora média da Lefosse, cada passagem acrescenta [R$ X] por ano. Hoje, 1.123 clientes atendem com uma única prática.',
-    { s: 13, c: 'E4E1DE', x: X0, y: 3.2, w: 6.7, h: 1.3, ls: 1.22 });
+  crumb(s, cc(ctx), 'OPORTUNIDADE DE RETORNO', true);
+  if (ctx.exec) chip(s, 'COMPLETA', '· SLIDE ' + ctx.ref.conta + ' E APÊNDICE A3', true); else chip(s, 'APÊNDICE', 'A3 · CENÁRIOS DE RETORNO', true);
+  head(s, 'O potencial econômico da expansão entre práticas', 'Uma diferença de 282 horas anuais entre as medianas de clientes atendidos por uma e por duas práticas.', true, { w: 7.6, two: true, sw: 7.4 });
+  T(s, 'Os clientes atendidos por uma prática têm mediana de 119 horas por ano; entre os atendidos por duas, a mediana é de 401 horas. Há 1.123 clientes na primeira condição. A partir da hora efetiva, podemos estimar o potencial econômico das iniciativas de expansão.',
+    { s: 12.5, c: 'E4E1DE', x: X0, y: 3.35, w: 6.7, h: 1.6, ls: 1.22 });
   const bx = 8.9, base = 5.25, sc = 2.4 / 401;
   [[119, '1 PRÁTICA', '59595A'], [401, '2 PRÁTICAS', LIME]].forEach((b, i) => {
     const h = b[0] * sc, x = bx + i * 1.75;
@@ -799,7 +830,7 @@ S.conta = (s, ctx) => {
   });
   T(s, '+282h', { f: H, s: 14, b: true, c: LIME, x: 11.9, y: 2.8, w: 0.9, h: 0.3 });
   line(s, X0, 5.75, CW, 0, '3A3A3C');
-  const k = [['3,4×', 'horas com a segunda prática'], ['1.123', 'clientes com uma única prática'], ['R$ 1,0 mi', 'potencial anual do Google'], ['R$ 384 mil', 'investimento em 12 meses']];
+  const k = [['3,4×', 'mediana de horas com duas práticas'], ['1.123', 'clientes com uma única prática'], ['R$ 1,0 mi', 'mídia equivalente estimada (Google)'], ['R$ 384 mil', 'investimento anual']];
   k.forEach((v, i) => {
     const x = X0 + i * (CW / 4);
     T(s, v[0], { f: H, s: 24, b: true, c: i === 3 ? 'FFFFFF' : LIME, x, y: 5.9, w: 2.7, h: 0.45, cs: -0.6 });
@@ -811,89 +842,94 @@ S.investimento = (s, ctx) => {
   bg(s, 'bone'); chrome(s, ctx);
   crumb(s, cc(ctx), 'INVESTIMENTO');
   if (!ctx.exec) chip(s, 'APÊNDICE', 'A1 E A2 · CONDIÇÕES E PROGRAMA');
-  head(s, 'Investimento', 'O mesmo valor de 2026, agora aplicado à execução em três frentes.');
+  head(s, 'Investimento', 'O mesmo investimento mensal de 2026, agora com atuação em três frentes complementares.');
   marker(s, 'R$ 32 mil', { s: 62, x: X0, y: 2.7, h: 1.05, cs: -2.4, w: 4.1 });
   T(s, 'por mês  ·  R$ 384 mil em 12 meses', { f: H, s: 17, b: true, x: X0, y: 3.88, w: 6, h: 0.35 });
   line(s, 7.6, 2.72, 4.83, 0, INK);
   T(s, '50h', { f: H, s: 48, b: true, x: 7.6, y: 2.82, w: 3, h: 0.85, cs: -1.6 });
-  T(s, 'por mês, 600 no ano. Reuniões, governança e POC incluídas.', { s: 12.5, c: G1, x: 7.6, y: 3.7, w: 4.6, h: 0.55, ls: 1.15 });
-  const rows = [['2026', 'Discovery e diagnóstico', 'Inteligência sobre como a Lefosse gera negócios.', G1], ['2027', 'Execução em três frentes', 'Comercial e inteligência, Growth e marketing digital, Projetos estruturantes e POC do Radar ABM.', INK]];
-  mono(s, 'MESMO VALOR MENSAL, ESCOPO AMPLIADO', X0, 4.65, 5, G1, 7.5, 1.2);
+  T(s, 'por mês, 600 no ano. Reuniões, governança, projetos e implantação da POC incluídos.', { s: 12.5, c: G1, x: 7.6, y: 3.7, w: 4.7, h: 0.55, ls: 1.15 });
+  const rows = [['2026', 'Discovery Lefosse', 'Diagnóstico e direcionamento estratégico: como a Lefosse gera negócios e onde pode crescer.', G1],
+    ['2027', 'Strategic Growth Partnership', 'Comercial, Growth e Projetos, com a implantação da POC do Radar ABM.', INK]];
+  mono(s, 'MESMO INVESTIMENTO MENSAL, ATUAÇÃO AMPLIADA', X0, 4.62, 6, G1, 7.5, 1.2);
   rows.forEach((r, i) => {
-    const y = 4.95 + i * 0.7;
+    const y = 4.92 + i * 0.68;
     line(s, X0, y, CW, 0, i === 0 ? INK : 'C9C3BD');
-    T(s, r[0], { f: H, s: 22, b: true, c: i === 0 ? G2 : INK, x: X0, y: y + 0.13, w: 1.1, h: 0.42, cs: -0.6 });
-    T(s, r[1], { f: H, s: 14, b: true, c: r[3], x: 2.3, y: y + 0.2, w: 3.2, h: 0.3 });
-    T(s, r[2], { s: 11.5, c: G1, x: 5.6, y: y + 0.14, w: 6.3, h: 0.5, ls: 1.12 });
+    T(s, r[0], { f: H, s: 22, b: true, c: i === 0 ? G2 : INK, x: X0, y: y + 0.12, w: 1.1, h: 0.42, cs: -0.6 });
+    T(s, r[1], { f: H, s: 14, b: true, c: r[3], x: 2.3, y: y + 0.19, w: 3.3, h: 0.3 });
+    T(s, r[2], { s: 11.5, c: G1, x: 5.75, y: y + 0.13, w: 6.6, h: 0.5, ls: 1.12 });
   });
-  line(s, X0, 6.35, CW, 0, 'C9C3BD');
-  T(s, 'A contratação do Analista, a execução técnica externa e a continuidade do Radar após a POC são decisões à parte.', { s: 10.5, c: G1, italic: true, x: X0, y: 6.48, w: 9.5, h: 0.25 });
+  line(s, X0, 6.28, CW, 0, 'C9C3BD');
+  T(s, [run('Dentro dos honorários: ', { bold: true, color: INK }), run('atuação em todos os projetos e implantação da POC.  ', { color: G1 }),
+    run('Orçados à parte pela Lefosse: ', { bold: true, color: INK }), run('Analista, parceiros, ferramentas e conectores de dados.', { color: G1 })],
+    { s: 10.5, x: X0, y: 6.42, w: CW, h: 0.28 });
 };
 
 S.canvas = (s, ctx) => {
   bg(s, 'light'); chrome(s, ctx);
-  crumb(s, cc(ctx), 'CANVAS 2027');
-  head(s, 'Canvas de estratégia e execução 2027', 'A proposta inteira em uma página: onde queremos chegar, como, com quem e como vamos medir.');
-  rect(s, X0, 2.58, CW, 0.62, INK);
-  mono(s, 'AMBIÇÃO', X0 + 0.22, 2.81, 1.2, LIME, 7.5, 1.2);
-  T(s, 'Fazer da Lefosse a referência da advocacia full service em inteligência de mercado, gestão comercial e contribuição do marketing.',
-    { f: H, s: 13, b: true, c: 'FFFFFF', x: 2.35, y: 2.58, w: 9.9, h: 0.62, v: 'middle', ls: 1.05 });
-  const y2 = 3.28, h2 = 2.28, ws = [2.05, 2.36, 2.36, 2.36, 2.3];
+  crumb(s, cc(ctx), 'STRATEGIC GROWTH PARTNERSHIP 2027');
+  head(s, 'Canvas de estratégia e execução 2027', 'A visão integrada do trabalho: objetivos, entregas, responsabilidades e indicadores.');
+  rect(s, X0, 2.56, CW, 0.6, INK);
+  mono(s, 'AMBIÇÃO', X0 + 0.22, 2.78, 1.2, LIME, 7.5, 1.2);
+  T(s, 'Consolidar a Lefosse como referência em inteligência de mercado, desenvolvimento comercial e contribuição do marketing na advocacia full service.',
+    { f: H, s: 12.5, b: true, c: 'FFFFFF', x: 2.35, y: 2.56, w: 9.85, h: 0.6, v: 'middle', ls: 1.05 });
+  const y2 = 3.24, h2 = 2.42, ws = [2.25, 2.3, 2.3, 2.3, 2.28];
   const xs = []; ws.reduce((acc, w) => { xs.push(acc); return acc + w; }, X0);
   const lab = (t, x, y, c) => mono(s, t, x, y, 2.2, c || G2, 6.5, 0.9);
   rect(s, xs[0], y2, ws[0] - 0.06, h2, TINT);
   lab('DESAFIOS 2027', xs[0] + 0.15, y2 + 0.15, G1);
-  ['Funil sem origem nem dono.', 'Atenção que ainda não vira contato.', 'Recomendações que ainda estão no papel.'].forEach((t, i) => {
-    T(s, '0' + (i + 1), { f: H, s: 14, b: true, c: G3, x: xs[0] + 0.15, y: y2 + 0.45 + i * 0.6, w: 0.4, h: 0.3 });
-    T(s, t, { s: 10, b: true, x: xs[0] + 0.55, y: y2 + 0.45 + i * 0.6, w: ws[0] - 0.75, h: 0.5, ls: 1.08 });
+  ['Visibilidade limitada das oportunidades e de sua origem.', 'Potencial de ampliar os contatos gerados pelos canais.', 'Implementação das recomendações priorizadas.'].forEach((t, i) => {
+    T(s, '0' + (i + 1), { f: H, s: 13, b: true, c: G3, x: xs[0] + 0.15, y: y2 + 0.44 + i * 0.64, w: 0.4, h: 0.3 });
+    T(s, t, { s: 9.5, b: true, x: xs[0] + 0.52, y: y2 + 0.45 + i * 0.64, w: ws[0] - 0.72, h: 0.55, ls: 1.08 });
   });
-  const fr = [['FRENTE A', 'Comercial e inteligência', 'Funil rastreável e cross-selling como motor.', 'Desenhar, pilotar, adotar e escalar.', 'Funil pactuado · Analista em rotina · plano de carteira · POC do Radar'],
-    ['FRENTE B', 'Growth e marketing digital', 'Converter a atenção e medir a contribuição.', 'Ciclos de teste a cada 2 a 3 semanas.', 'Data layer · painel mensal · experimentos · SEO e busca com IA'],
-    ['FRENTE C', 'Projetos estruturantes', 'Implantar os oito projetos do diagnóstico.', 'Quatro portões por projeto, 15h por mês.', 'Onda 1: P01, P02, P05 · Onda 2: pilotos · Onda 3: expansão']];
+  const fr = [['FRENTE A', 'Business Development\n& Intelligence', 'Funil acompanhado e oportunidades entre práticas.', 'Desenho, piloto, adoção e expansão.', 'Funil acordado · Analista em rotina · plano de carteira · POC do Radar'],
+    ['FRENTE B', 'Digital Marketing\n& Growth', 'Ampliar a contribuição dos canais e medir resultados.', 'Ciclos de teste a cada 2 a 3 semanas.', 'Camada de dados · painel mensal · experimentos · SEO e busca com IA'],
+    ['FRENTE C', 'Strategic Implementation\n& Governance', 'Conduzir a implantação dos oito projetos priorizados.', 'Quatro etapas por projeto, 15h por mês nos honorários.', 'Onda 1: P01, P02, P05 · Onda 2: pilotos · Onda 3: expansão']];
   fr.forEach((f, i) => {
-    const x = xs[i + 1], w = ws[i + 1] - 0.06, tx = x + 0.15, tw = w - 0.3;
+    const x = xs[i + 1], w = ws[i + 1] - 0.06, tx = x + 0.15, tw = w - 0.28;
     rect(s, x, y2, w, h2, 'FFFFFF', LINE);
     lab(f[0], tx, y2 + 0.15, INK);
-    T(s, f[1], { f: H, s: 11.5, b: true, x: tx, y: y2 + 0.32, w: tw, h: 0.24, cs: -0.2 });
-    lab('OBJETIVO', tx, y2 + 0.64); T(s, f[2], { s: 9, x: tx, y: y2 + 0.79, w: tw, h: 0.32, ls: 1.02 });
-    lab('MÉTODO', tx, y2 + 1.16); T(s, f[3], { s: 9, x: tx, y: y2 + 1.31, w: tw, h: 0.32, ls: 1.02 });
-    lab('ENTREGAS', tx, y2 + 1.68); T(s, f[4], { s: 8.5, c: G1, x: tx, y: y2 + 1.83, w: tw, h: 0.42, ls: 1.02 });
+    T(s, f[1], { f: H, s: 10.5, b: true, x: tx, y: y2 + 0.32, w: tw, h: 0.38, ls: 1.0, cs: -0.2 });
+    lab('OBJETIVO', tx, y2 + 0.8); T(s, f[2], { s: 9, x: tx, y: y2 + 0.95, w: tw, h: 0.32, ls: 1.02 });
+    lab('MÉTODO', tx, y2 + 1.33); T(s, f[3], { s: 9, x: tx, y: y2 + 1.48, w: tw, h: 0.32, ls: 1.02 });
+    lab('ENTREGAS', tx, y2 + 1.86); T(s, f[4], { s: 8.5, c: G1, x: tx, y: y2 + 2.01, w: tw, h: 0.38, ls: 1.02 });
   });
   const xi = xs[4], wi = ws[4];
   rect(s, xi, y2, wi, h2, INK);
-  lab('DEZEMBRO 2027 · AS 5 PERGUNTAS', xi + 0.15, y2 + 0.15, LIME);
-  ['Mandatos via marketing', 'Painel mensal por canal', '90% das propostas no CRM', 'Leads com origem: 90%', 'Testes todo mês'].forEach((t, i) => {
-    const y = y2 + 0.47 + i * 0.36;
-    mono(s, '0' + (i + 1), xi + 0.15, y + 0.03, 0.3, LIME, 7, 0.8);
-    T(s, t, { s: 9.5, b: true, c: 'FFFFFF', x: xi + 0.45, y, w: wi - 0.5, h: 0.3 });
+  lab('DEZEMBRO 2027 · AS 5 QUESTÕES', xi + 0.15, y2 + 0.15, LIME);
+  [['Marketing como ativo', 'Contribuição nos mandatos'], ['Retorno dos canais', 'Painel mensal por canal'], ['Funil visível', '90% das propostas no CRM'],
+   ['Canais que geram contatos', 'Leads com origem registrada'], ['Melhoria contínua', 'Testes todos os meses']].forEach((t, i) => {
+    const y = y2 + 0.42 + i * 0.395;
+    mono(s, '0' + (i + 1), xi + 0.15, y + 0.02, 0.3, LIME, 7, 0.8);
+    T(s, t[0], { s: 9, b: true, c: 'FFFFFF', x: xi + 0.45, y, w: wi - 0.5, h: 0.18 });
+    T(s, t[1], { s: 8.5, c: DG, x: xi + 0.45, y: y + 0.17, w: wi - 0.5, h: 0.18 });
   });
-  const y3 = 5.64, h3 = 1.2, w3 = [4.43, 2.3, 2.3, 2.4];
+  const y3 = 5.74, h3 = 1.14, w3 = [4.43, 2.3, 2.3, 2.4];
   const x3 = []; w3.reduce((acc, w) => { x3.push(acc); return acc + w; }, X0);
   rect(s, x3[0], y3, w3[0] - 0.06, h3, 'FFFFFF', LINE);
   lab('MARCOS TRIMESTRAIS', x3[0] + 0.15, y3 + 0.13, INK);
-  [['Q1', 'Baseline, funil e POC no ar.'], ['Q2', 'Decisão do Radar e pilotos.'], ['Q3', 'Adoção e expansão.'], ['Q4', 'Painel e plano 2028.']].forEach((q, i) => {
+  [['Q1', 'Referência inicial, funil e POC no ar.'], ['Q2', 'Decisão do Radar e pilotos.'], ['Q3', 'Adoção e expansão.'], ['Q4', 'Painel e plano 2028.']].forEach((q, i) => {
     const qx = x3[0] + 0.15 + i * 1.04;
-    rect(s, qx, y3 + 0.38, 0.34, 0.2, LIME);
-    T(s, q[0], { f: H, s: 9, b: true, x: qx, y: y3 + 0.39, w: 0.34, h: 0.18, a: 'center' });
-    T(s, q[1], { s: 8.5, c: G1, x: qx, y: y3 + 0.64, w: 0.95, h: 0.52, ls: 1.05 });
+    rect(s, qx, y3 + 0.36, 0.34, 0.2, LIME);
+    T(s, q[0], { f: H, s: 9, b: true, x: qx, y: y3 + 0.37, w: 0.34, h: 0.18, a: 'center' });
+    T(s, q[1], { s: 8.5, c: G1, x: qx, y: y3 + 0.62, w: 0.95, h: 0.48, ls: 1.05 });
   });
   rect(s, x3[1], y3, w3[1] - 0.06, h3, 'FFFFFF', LINE);
   lab('GOVERNANÇA', x3[1] + 0.15, y3 + 0.13, INK);
-  ['Semanal · prioridades e horas', 'Mensal · diretoria e painel', 'Trimestral · revisão de rota'].forEach((t, i) => T(s, t, { s: 9.5, x: x3[1] + 0.15, y: y3 + 0.38 + i * 0.25, w: w3[1] - 0.3, h: 0.24 }));
+  ['Semanal · prioridades e horas', 'Mensal · diretoria e painel', 'Trimestral · revisão de prioridades'].forEach((t, i) => T(s, t, { s: 9, x: x3[1] + 0.15, y: y3 + 0.38 + i * 0.24, w: w3[1] - 0.3, h: 0.22 }));
   rect(s, x3[2], y3, w3[2] - 0.06, h3, LIME);
   lab('INVESTIMENTO', x3[2] + 0.15, y3 + 0.13, INK);
-  T(s, 'R$ 32 mil/mês', { f: H, s: 17, b: true, x: x3[2] + 0.15, y: y3 + 0.33, w: w3[2] - 0.3, h: 0.34, cs: -0.5 });
-  T(s, 'R$ 384 mil no ano · 50h por mês · POC incluída', { s: 9, x: x3[2] + 0.15, y: y3 + 0.72, w: w3[2] - 0.35, h: 0.4, ls: 1.05 });
+  T(s, 'R$ 32 mil/mês', { f: H, s: 17, b: true, x: x3[2] + 0.15, y: y3 + 0.31, w: w3[2] - 0.3, h: 0.34, cs: -0.5 });
+  T(s, 'R$ 384 mil no ano · 50h por mês · projetos e POC incluídos', { s: 8.5, x: x3[2] + 0.15, y: y3 + 0.68, w: w3[2] - 0.35, h: 0.4, ls: 1.05 });
   rect(s, x3[3], y3, w3[3], h3, 'FFFFFF', LINE);
   lab('PRÓXIMOS PASSOS', x3[3] + 0.15, y3 + 0.13, INK);
-  ['Devolutiva da proposta', 'Diretoria e comitê', 'Kickoff em janeiro'].forEach((t, i) => {
-    mono(s, '0' + (i + 1), x3[3] + 0.15, y3 + 0.4 + i * 0.25, 0.3, G1, 7, 0.8);
-    T(s, t, { s: 9, b: i === 2, x: x3[3] + 0.42, y: y3 + 0.37 + i * 0.25, w: w3[3] - 0.5, h: 0.24 });
+  ['Discussão da proposta', 'Diretoria e comitê', 'Início do trabalho em janeiro'].forEach((t, i) => {
+    mono(s, '0' + (i + 1), x3[3] + 0.15, y3 + 0.4 + i * 0.24, 0.3, G1, 7, 0.8);
+    T(s, t, { s: 9, b: i === 2, x: x3[3] + 0.42, y: y3 + 0.37 + i * 0.24, w: w3[3] - 0.5, h: 0.22 });
   });
 };
 
 // ---------- appendix ----------
-const ACH = ['Premissas e condições', 'O programa completo', 'A conta em detalhe', 'Radar ABM: caso e conformidade', 'Os primeiros 90 dias', 'Metas de Growth'];
+const ACH = ['Premissas e condições', 'O programa completo', 'Cenários de retorno', 'Radar ABM: caso, conectores e conformidade', 'Os primeiros 90 dias', 'Metas de Growth'];
 S.apdiv = (s, ctx) => {
   bg(s, 'dark');
   s.addImage({ path: A + 'apendice.jpg', x: 8.33, y: 0, w: 5.0, h: 7.5 });
@@ -918,75 +954,88 @@ function simpleTable(s, hdr, rows, opts) {
   s.addTable(data, Object.assign({ x: X0, y: 2.65, w: CW }, opts));
 }
 S.a1 = (s, ctx) => {
-  apHead(s, ctx, 'A1', 'PREMISSAS E CONDIÇÕES', 'Premissas e condições', 'Condições combinadas antes do início, com um ponto de decisão no mês 4.');
+  apHead(s, ctx, 'A1', 'PREMISSAS E CONDIÇÕES', 'Premissas e condições', 'Condições combinadas antes do início, com uma avaliação ao final do quarto mês.');
   simpleTable(s, ['TEMA', 'CONDIÇÃO'], [
-    ['Metas', 'Propostas e condicionadas a kickoff, baseline, elegibilidade dos registros e adoção pelas equipes. Não são garantia de receita.'],
-    ['Horas', '50 horas por mês, 600 no ano. 15 horas mensais protegidas para projetos; 10 horas mensais para a POC enquanto ela durar.'],
-    ['Projetos', 'Capacidade consultiva de 180 horas por ano. Oito projetos mapeados e priorizados, sem compromisso de conclusão integral de todos.'],
+    ['Metas', 'Propostas e condicionadas ao início do trabalho, à referência inicial, à elegibilidade dos registros e à adoção pelas equipes. Não são garantia de receita.'],
+    ['Horas', '50 horas por mês, 600 no ano. 15 horas mensais reservadas para projetos; 10 horas mensais para a POC enquanto ela durar.'],
+    ['Projetos', 'Atuação da Velora em todos os projetos dentro dos honorários (180 horas por ano). Orçamento próprio só para parceiros, terceiros e ferramentas.'],
     ['Execução técnica', 'Alterações em sistemas, site e integrações são executadas por TI ou fornecedor e aprovadas à parte pela Lefosse.'],
-    ['POC do Radar ABM', 'Sem custo de tecnologia durante a POC. Continuidade decidida no mês 4, com custo e business case próprios.'],
+    ['POC do Radar ABM', 'Implantação sem custo adicional. Requer aprovação de Compliance para o uso de IA; conectores de dados licenciados têm custo próprio.'],
     ['Atendimento', 'Primeira resposta em até 4 horas em horário útil. Não é prazo de resolução.'],
-    ['Comerciais', 'Pagamento [condição] · aviso prévio [condição] · proposta válida por [30 dias].']],
-    { colW: [2.6, 8.83], rowH: [0.32, 0.5, 0.5, 0.5, 0.5, 0.5, 0.42, 0.42] });
+    ['Comerciais', 'Condições comerciais finais a formalizar entre as partes.']],
+    { colW: [2.6, 8.83], rowH: [0.32, 0.52, 0.5, 0.52, 0.5, 0.52, 0.42, 0.42] });
 };
 S.a2 = (s, ctx) => {
-  apHead(s, ctx, 'A2', 'O PROGRAMA COMPLETO', 'O programa completo', 'O fee da Velora e as decisões que a Lefosse toma à parte.');
+  apHead(s, ctx, 'A2', 'O PROGRAMA COMPLETO', 'O programa completo', 'O investimento da Velora e as decisões de contratação e implantação conduzidas pela Lefosse.');
   simpleTable(s, ['COMPONENTE', 'RESPONSÁVEL', 'CUSTO', 'QUANDO SE DECIDE'], [
-    ['Equipe Velora', 'Velora', 'R$ 32 mil por mês', 'Nesta proposta'],
-    ['Analista de Pipeline', 'Contratação Lefosse', '[faixa salarial]', 'Até o mês 2, com perfil desenhado pela Velora'],
-    ['Execução técnica (data layer, site, integrações)', 'TI ou fornecedor', 'Por projeto', 'Na especificação de cada projeto'],
-    ['Radar ABM após a POC', 'Velora e Lefosse', 'A definir', 'Gate do mês 4'],
+    ['Equipe Velora, projetos e POC', 'Velora', 'R$ 32 mil por mês', 'Nesta proposta'],
+    ['Analista de Pipeline', 'Contratação Lefosse', 'A definir com a Lefosse', 'Até o mês 2, com perfil desenhado pela Velora'],
+    ['Parceiros, terceiros e ferramentas dos projetos', 'Lefosse, com apoio da Velora', 'Por projeto', 'Na especificação de cada projeto'],
+    ['Conectores de dados do Radar ABM', 'Lefosse, após Compliance', 'Licença de cada fornecedor', 'Na configuração da POC'],
+    ['Radar ABM após a POC', 'Velora e Lefosse', 'A definir', 'Avaliação ao final do quarto mês'],
     ['Mídia paga', 'Lefosse', 'Não prevista', 'Se algum teste pedir']],
-    { colW: [3.6, 2.4, 2.1, 3.33], rowH: [0.32, 0.52, 0.52, 0.52, 0.52, 0.52] });
-  line(s, X0, 6.05, CW, 0, INK);
-  T(s, [run('Referência: ', { bold: true, color: INK }), run('montar internamente uma equipe com growth, dados, RevOps e gestão de projetos custaria [R$ X] por mês.', { color: G1 })],
-    { s: 12.5, x: X0, y: 6.22, w: CW, h: 0.3 });
+    { colW: [3.55, 2.45, 2.2, 3.23], rowH: [0.32, 0.48, 0.48, 0.48, 0.48, 0.48, 0.48] });
+  line(s, X0, 6.12, CW, 0, INK);
+  T(s, [run('Dentro dos honorários: ', { bold: true, color: INK }), run('atuação nos oito projetos e implantação da POC. A Velora apoia a Lefosse na escolha e no orçamento de cada fornecedor.', { color: G1 })],
+    { s: 12, x: X0, y: 6.28, w: CW, h: 0.3 });
 };
 S.a3 = (s, ctx) => {
-  apHead(s, ctx, 'A3', 'A CONTA EM DETALHE', 'A conta em detalhe', 'Quantos clientes com uma segunda prática pagam R$ 384 mil, conforme a hora média.');
+  apHead(s, ctx, 'A3', 'CENÁRIOS DE RETORNO', 'Cenários econômicos de expansão entre práticas', 'Equivalências entre o investimento anual e a diferença de horas, conforme o valor por hora.');
   const rates = [800, 1000, 1200, 1500, 2000];
-  simpleTable(s, ['HORA MÉDIA', 'RECEITA ADICIONAL POR CLIENTE / ANO', 'CLIENTES PARA PAGAR O ANO'], rates.map(r => {
+  simpleTable(s, ['VALOR POR HORA (HIPÓTESE)', 'VALOR BRUTO ANUAL ESTIMADO POR CLIENTE', 'EQUIVALÊNCIA AO INVESTIMENTO (CLIENTES)'], rates.map(r => {
     const add = 282 * r, n = 384000 / add;
     return ['R$ ' + r.toLocaleString('pt-BR'), 'R$ ' + Math.round(add / 1000).toLocaleString('pt-BR') + ' mil', n.toFixed(1).replace('.', ',')];
-  }), { w: 8.2, colW: [2.2, 3.2, 2.8], rowH: [0.32, 0.45, 0.45, 0.45, 0.45, 0.45] });
+  }), { w: 8.2, colW: [2.4, 3.0, 2.8], rowH: [0.32, 0.45, 0.45, 0.45, 0.45, 0.45] });
   mono(s, 'PREMISSAS', 9.7, 2.7, 3, G1, 7.5, 1.2);
-  T(s, '282 horas adicionais por ano: diferença entre as medianas de clientes com uma e com duas práticas (119h e 401h).\n\nHoras não equivalem a faturamento ou margem. A conta será refeita com os dados de faturamento da Lefosse no baseline.\n\nBase de 1.123 clientes com uma única prática.',
-    { s: 11, c: G1, x: 9.7, y: 3.0, w: 2.73, h: 3.4, ls: 1.18 });
+  T(s, '282 horas por ano: diferença entre as medianas de clientes atendidos por uma e por duas práticas (119h e 401h).\n\nSimulação baseada na diferença entre medianas, não em uma medição longitudinal do efeito do cross-selling.\n\nHoras não equivalem a faturamento ou margem. Os valores fracionários são equivalências matemáticas.',
+    { s: 10.5, c: G1, x: 9.7, y: 3.0, w: 2.73, h: 3.5, ls: 1.18 });
 };
 S.a4 = (s, ctx) => {
-  apHead(s, ctx, 'A4', 'RADAR ABM', 'Radar ABM: caso e conformidade', 'Na prática, uma mudança fiscal chega a Tributário como hipótese fundamentada.');
+  apHead(s, ctx, 'A4', 'RADAR ABM', 'Radar ABM: caso, conectores e conformidade', 'Exemplo de como uma mudança fiscal pode apoiar a análise de oportunidades pela prática de Tributário.');
   const st = [['Movimentação', 'Nova interpretação fiscal publicada.'], ['Fonte oficial', 'Documento, data, origem e evidência.'], ['Impacto', 'Setores e empresas potencialmente afetados.'],
-    ['Carteira', 'Contas e práticas pertinentes.'], ['Hipótese', 'Tese, evidência e grau de confiança.'], ['Validação', 'Tributário verifica a aplicabilidade e decide.']];
+    ['Carteira', 'Contas e práticas pertinentes.'], ['Hipótese', 'Tese, evidência e grau de confiança.'], ['Avaliação', 'Tributário avalia a aplicabilidade e decide.']];
   st.forEach((k, i) => {
-    const x = X0 + (i % 3) * 2.55, y = 2.7 + Math.floor(i / 3) * 1.15, last = i === 5;
+    const x = X0 + (i % 3) * 2.55, y = 2.7 + Math.floor(i / 3) * 1.08, last = i === 5;
     rect(s, x, y, 2.4, 1.0, last ? INK : 'E4DED8');
-    mono(s, '0' + (i + 1), x + 0.18, y + 0.15, 0.4, last ? LIME : G1, 7, 0.8);
-    T(s, k[0], { f: H, s: 14, b: true, c: last ? 'FFFFFF' : INK, x: x + 0.18, y: y + 0.35, w: 2.1, h: 0.26 });
-    T(s, k[1], { s: 10, c: last ? DG : G1, x: x + 0.18, y: y + 0.62, w: 2.1, h: 0.35 });
+    mono(s, '0' + (i + 1), x + 0.18, y + 0.13, 0.4, last ? LIME : G1, 7, 0.8);
+    T(s, k[0], { f: H, s: 13, b: true, c: last ? 'FFFFFF' : INK, x: x + 0.18, y: y + 0.3, w: 2.1, h: 0.25 });
+    T(s, k[1], { s: 9.5, c: last ? DG : G1, x: x + 0.18, y: y + 0.56, w: 2.1, h: 0.38, ls: 1.08 });
   });
-  mono(s, 'FONTES CANDIDATAS', X0, 5.18, 3, G1, 7.5, 1.2);
-  T(s, 'Receita Federal · DOU · CARF · STF · STJ · CVM · fontes empresariais públicas', { f: H, s: 13, b: true, x: X0, y: 5.45, w: 7.6, h: 0.3 });
-  rect(s, 8.95, 2.7, 3.48, 3.6, INK);
-  mono(s, 'CONFORMIDADE', 9.2, 2.95, 3, LIME, 7.5, 1.2);
-  T(s, 'Desenhado dentro do Provimento 205/2021 da OAB: o Radar gera inteligência interna, sem abordagem automática ou captação ativa.\n\nTrabalha com fontes públicas e dados de empresas, em linha com a LGPD.\n\nToda hipótese passa pelo sócio responsável antes de qualquer contato.',
-    { s: 11, c: 'E4E1DE', x: 9.2, y: 3.25, w: 3.0, h: 2.9, ls: 1.18 });
+  const cy = 4.98;
+  line(s, X0, cy, 7.6, 0, INK);
+  mono(s, 'FONTES PÚBLICAS  ·  SEM CUSTO', X0, cy + 0.15, 4, G1, 7.5, 1.2);
+  T(s, 'DOU · Receita Federal · CARF · STF e STJ · DataJud (CNJ) · CVM', { f: H, s: 12, b: true, x: X0, y: cy + 0.38, w: 7.6, h: 0.26 });
+  line(s, X0, cy + 0.78, 7.6, 0, LINE);
+  mono(s, 'CONECTORES LICENCIADOS  ·  CUSTO À PARTE  ·  EXEMPLOS A AVALIAR', X0, cy + 0.93, 7, G1, 7.5, 1.2);
+  [['Processos e diários oficiais', 'Jusbrasil · Escavador · Digesto'], ['Dados cadastrais e societários, com base legal na LGPD', 'Neoway · BigDataCorp'], ['Notícias regulatórias e tributárias', 'JOTA PRO · Valor PRO']].forEach((r, i) => {
+    const y = cy + 1.16 + i * 0.26;
+    T(s, r[0], { s: 10.5, c: G1, x: X0, y, w: 3.9, h: 0.22 });
+    T(s, r[1], { s: 10.5, b: true, x: X0 + 3.95, y, w: 3.65, h: 0.22 });
+  });
+  rect(s, 8.95, 2.7, 3.48, 4.2, INK);
+  mono(s, 'COMPLIANCE E CONFORMIDADE', 9.2, 2.95, 3.1, LIME, 7.5, 1.0);
+  T(s, [run('Antes da POC: ', { bold: true, color: 'FFFFFF' }), run('aprovação de Compliance para o uso de IA e para cada conector de dados.', { color: 'E4E1DE' })],
+    { s: 10.5, x: 9.2, y: 3.25, w: 3.0, h: 0.75, ls: 1.18 });
+  T(s, 'Uso interno de inteligência, com critérios de fontes, privacidade e revisão jurídica a validar com a Lefosse, à luz do Provimento 205/2021 da OAB e da LGPD.',
+    { s: 10.5, c: 'E4E1DE', x: 9.2, y: 4.05, w: 3.0, h: 1.3, ls: 1.18 });
+  T(s, 'Sem abordagem automática nem captação ativa: cada hipótese passa pelo sócio responsável.', { s: 10.5, c: 'E4E1DE', x: 9.2, y: 5.3, w: 3.0, h: 0.8, ls: 1.18 });
 };
 S.a5 = (s, ctx) => {
-  apHead(s, ctx, 'A5', 'OS PRIMEIROS 90 DIAS', 'Os primeiros 90 dias', 'Nos primeiros 90 dias, cada entrega da Velora pede uma decisão da Lefosse.');
+  apHead(s, ctx, 'A5', 'OS PRIMEIROS 90 DIAS', 'Os primeiros 90 dias', 'Velora e Lefosse desenvolvem as bases do trabalho, iniciam os pilotos e avaliam os primeiros resultados.');
   simpleTable(s, ['FRENTE', '30 DIAS · ESTRUTURAR', '60 DIAS · ATIVAR', '90 DIAS · AVALIAR'], [
-    ['A · Comercial', 'Perfil, critérios de funil e playbook. Lefosse valida perfil e prática.', 'Ramp-up e rotina-piloto. Lefosse mobiliza Analista e prática.', 'Leitura de registros e passagens. Lefosse decide ajustes.'],
-    ['A · Radar ABM', 'Teses, contas e fontes. Lefosse escolhe práticas e sócios.', 'Dossiês em revisão. Especialistas avaliam hipóteses.', 'Relatório de utilidade. Lefosse prepara a decisão do mês 4.'],
-    ['B · Growth', 'Baseline, taxonomia e backlog. Lefosse nomeia TI.', 'Primeiros testes e especificações. Lefosse aprova prioridades.', 'Leitura inicial e metas. Lefosse pactua os próximos testes.'],
-    ['C · Projetos', 'Mapa de ondas e escopo. Diretoria prioriza.', 'Especificações e aceite. Áreas definem recursos.', 'Revisão do portfólio. Diretoria valida a próxima onda.']],
+    ['A · Comercial', 'Perfil, critérios de funil e guia de atuação. Lefosse valida perfil e prática.', 'Integração e rotina-piloto. Lefosse mobiliza Analista e prática.', 'Leitura de registros e passagens. Lefosse decide ajustes.'],
+    ['A · Radar ABM', 'Teses, contas e fontes. Lefosse escolhe práticas; Compliance avalia IA e conectores.', 'Exemplos em avaliação pelos especialistas.', 'Relatório de utilidade, base para a avaliação do quarto mês.'],
+    ['B · Growth', 'Referência inicial, taxonomia e lista de testes. Lefosse indica TI.', 'Primeiros testes e especificações. Lefosse aprova prioridades.', 'Leitura inicial e metas. Próximos testes definidos em conjunto.'],
+    ['C · Projetos', 'Mapa de ondas e escopo. Diretoria prioriza.', 'Especificações e orçamentos externos. Áreas definem recursos.', 'Revisão do portfólio. Diretoria valida a próxima onda.']],
     { colW: [2.0, 3.15, 3.14, 3.14], rowH: [0.32, 0.78, 0.78, 0.78, 0.78] });
 };
 S.a6 = (s, ctx) => {
-  apHead(s, ctx, 'A6', 'METAS DE GROWTH', 'Metas de Growth', 'Metas para 2027 a partir de um ponto de partida já medido.');
+  apHead(s, ctx, 'A6', 'METAS DE GROWTH', 'Metas de Growth', 'Metas de 2027 a partir dos indicadores de partida, a serem alinhadas no primeiro mês.');
   simpleTable(s, ['INDICADOR', 'HOJE', 'DEZEMBRO DE 2027'], [
-    ['CTR orgânico geral', '1,3%', '[definir no baseline]'], ['CTR do Radar Lefosse', '0,56%', '[definir no baseline]'], ['Conversão da newsletter', '4,2%', 'Até 9,9% (hipótese a testar)'],
-    ['Acessos com origem identificável', '59%', '[90%]'], ['Leads com origem registrada no CRM', '0%', '90%']],
-    { w: 9.0, colW: [4.2, 1.8, 3.0], rowH: [0.32, 0.5, 0.5, 0.5, 0.5, 0.5] });
-  T(s, 'Metas pactuadas no baseline do mês 1.', { s: 11, c: G1, italic: true, x: X0, y: 5.85, w: 8, h: 0.3 });
+    ['CTR orgânico geral', '1,3%', 'A definir no primeiro mês'], ['CTR do Radar Lefosse', '0,56%', 'A definir no primeiro mês'], ['Conversão da newsletter', '4,2%', 'Até 9,9% (hipótese a testar)'],
+    ['Acessos com origem identificável', '59%', '90% (proposta, a confirmar)'], ['Leads com origem registrada no CRM', 'Sem registro estruturado', '90%']],
+    { w: 9.6, colW: [4.2, 2.3, 3.1], rowH: [0.32, 0.5, 0.5, 0.5, 0.5, 0.5] });
+  T(s, 'Metas alinhadas no primeiro mês, a partir da referência inicial.', { s: 11, c: G1, italic: true, x: X0, y: 5.85, w: 8, h: 0.3 });
 };
 
 // ---------- decks ----------
@@ -1027,9 +1076,9 @@ const execSpec = [['cover', 0], ['resumo', 0], ['desafio', 0], ['achados', 0], [
 (async () => {
   if (mainSpec.length !== 35) throw new Error('main deck has ' + mainSpec.length);
   const out = process.argv[2];
-  await buildDeck(out + '/Velora_Lefosse_2027_V9.pptx', mainSpec.concat(apSpec),
+  await buildDeck(out + '/Velora_Lefosse_2027_V10.pptx', mainSpec.concat(apSpec),
     { header: 'VELORA × LEFOSSE · PROPOSTA 2027', nav: NAV_MAIN, total: '35', exec: false, ref: REF, title: 'Velora × Lefosse · Proposta 2027' });
-  await buildDeck(out + '/Velora_Lefosse_2027_V9_Executiva.pptx', execSpec,
+  await buildDeck(out + '/Velora_Lefosse_2027_V10_Executiva.pptx', execSpec,
     { header: 'VELORA × LEFOSSE · VERSÃO EXECUTIVA', nav: NAV_EXEC, total: '12', exec: true, ref: REF, title: 'Velora × Lefosse · Versão executiva' });
   console.log('built');
 })();
