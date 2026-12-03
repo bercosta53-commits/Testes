@@ -155,21 +155,15 @@ S.ambicao = (s, ctx) => {
 
 const CHAPS = ['2026 em retrospecto', 'Estratégia e arquitetura', 'Comercial e inteligência', 'Growth e marketing digital', 'Projetos e execução', 'Investimento e retorno'];
 function divider(s, ctx, num, name, sub, active, desc) {
-  bg(s, 'divisor'); chrome(s, ctx, true);
+  bg(s, 'dark');
+  s.addImage({ path: A + 'div' + (active + 1) + '.jpg', x: 7.73, y: 0, w: 5.6, h: 7.5 });
+  chrome(s, ctx, true);
   T(s, [run('PARTE ' + num, { color: 'FFFFFF' }), run('  /  DE 0' + CHAPS.length, { color: DG })], { f: M, s: 8.5, x: X0, y: 1.03, w: 4, h: 0.2, cs: 1.4 });
   line(s, 0.72, 1.12, 0.18, 0, 'FFFFFF');
   T(s, num, { f: H, s: 150, b: true, c: 'FFFFFF', x: X0 - 0.08, y: 1.35, w: 5, h: 2.3, cs: -8, ls: 0.85 });
-  T(s, name, { f: H, s: 40, b: true, c: 'FFFFFF', x: X0, y: 3.72, w: 6.9, h: 1.2, cs: -1.2, ls: 0.95, v: 'bottom' });
+  T(s, name, { f: H, s: 40, b: true, c: 'FFFFFF', x: X0, y: 3.72, w: 6.6, h: 1.2, cs: -1.2, ls: 0.95, v: 'bottom' });
   if (desc) mono(s, desc, X0, 5.1, 6.5, LIME, 8, 1.4);
   T(s, sub, { s: 14, c: 'C9C6C3', x: X0, y: 5.42, w: 6.4, h: 0.8, ls: 1.22 });
-  const top = 1.75, rh = 0.56;
-  CHAPS.forEach((n, i) => {
-    const y = top + i * rh, on = i === active;
-    line(s, 8.2, y, 4.23, 0, on ? LIME : DL, on ? 1 : 0.75);
-    mono(s, '0' + (i + 1), 8.2, y + 0.2, 0.4, on ? 'FFFFFF' : '6E6C6B', 7.5, 0.8);
-    T(s, n, { f: H, s: 16, b: true, c: on ? 'FFFFFF' : '6E6C6B', x: 8.65, y: y + 0.14, w: 3.8, h: 0.32, cs: -0.3 });
-  });
-  line(s, 8.2, top + CHAPS.length * rh, 4.23, 0, DL);
 }
 S.div1 = (s, c) => divider(s, c, '01', '2026 em retrospecto', 'O trabalho realizado em 2026, os desafios da diretoria e os principais aprendizados.', 0, 'DISCOVERY LEFOSSE 2026');
 S.div2 = (s, c) => divider(s, c, '02', 'Estratégia e arquitetura', 'Como organizamos as três frentes de trabalho e adaptamos a capacidade às prioridades da Lefosse.', 1, 'STRATEGIC GROWTH PARTNERSHIP 2027');
@@ -1076,9 +1070,9 @@ const execSpec = [['cover', 0], ['resumo', 0], ['desafio', 0], ['achados', 0], [
 (async () => {
   if (mainSpec.length !== 35) throw new Error('main deck has ' + mainSpec.length);
   const out = process.argv[2];
-  await buildDeck(out + '/Velora_Lefosse_2027_V10.pptx', mainSpec.concat(apSpec),
+  await buildDeck(out + '/Velora_Lefosse_2027_V11.pptx', mainSpec.concat(apSpec),
     { header: 'VELORA × LEFOSSE · PROPOSTA 2027', nav: NAV_MAIN, total: '35', exec: false, ref: REF, title: 'Velora × Lefosse · Proposta 2027' });
-  await buildDeck(out + '/Velora_Lefosse_2027_V10_Executiva.pptx', execSpec,
+  await buildDeck(out + '/Velora_Lefosse_2027_V11_Executiva.pptx', execSpec,
     { header: 'VELORA × LEFOSSE · VERSÃO EXECUTIVA', nav: NAV_EXEC, total: '12', exec: true, ref: REF, title: 'Velora × Lefosse · Versão executiva' });
   console.log('built');
 })();
