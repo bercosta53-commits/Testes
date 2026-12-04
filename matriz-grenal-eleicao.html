@@ -66,6 +66,19 @@ td.n{text-align:right;white-space:nowrap}
 .src a{color:inherit}
 .src li{margin-bottom:4px;overflow-wrap:anywhere}
 .alt{background:var(--panel);border-block:1px solid var(--line)}
+.prob{display:grid;gap:16px}
+.pr{display:grid;grid-template-columns:minmax(0,14em) minmax(0,1fr) 4.6em;gap:6px 14px;align-items:center}
+.pr .lbl{font-weight:600;line-height:1.25}
+.pr .lbl small{display:block;font-weight:400;color:var(--mute);font-size:13px}
+.pr .track{position:relative;height:30px;background:var(--line);border-radius:6px;overflow:hidden}
+.pr .track i{position:absolute;inset:0 auto 0 0;background:var(--c);border-radius:6px}
+.pr .track b{position:absolute;inset:0 auto 0 0;border-right:3px dashed var(--ink);opacity:.35}
+.pr .v{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:28px;text-align:right;white-space:nowrap}
+.pr.hit .v::after{content:" ✓";color:var(--ok);font-size:20px}
+.inputs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:18px 0 24px}
+.cell .odds{margin-top:12px;padding-top:10px;border-top:1px solid #2c343a;font-size:14px;color:#a9b3b9}
+.cell .odds b{color:#fff;font-size:16px}
+@media(max-width:600px){.pr{grid-template-columns:minmax(0,1fr) 4.6em}.pr .track{grid-column:1/-1;grid-row:2}.inputs{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:860px){.top,.two{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.matrix{grid-template-columns:minmax(0,1fr);grid-template-rows:none}.matrix .ch,.matrix .rh,.matrix .corner{display:none}.cell .tag{display:block}table{font-size:13px}th,td{padding:6px 4px}.row{grid-template-columns:minmax(0,1fr) 4em}.row .bar{grid-column:1/-1;grid-row:2}}
 @media(prefers-reduced-motion:reduce){.meter i{transition:none}}
@@ -76,7 +89,7 @@ td.n{text-align:right;white-space:nowrap}
 <div class="wrap">
 <div class="top">
 <div>
-<h1>Só o lulista gremista fechou 2026 com 100%: ganhou a eleição e salvou o time</h1>
+<h1>Só o lulista gremista fechou 2026 com 100%, e após o 1º turno ele tinha só 7% de chance</h1>
 <p class="lede">A matriz pontua só dois resultados finais: quem <b>ganhou a eleição presidencial</b> (decidida no 2º turno, já que ninguém passou de 50% no 1º) e quem <b>escapou do rebaixamento</b> no Brasileirão. Cada acerto vale 1 ponto.</p>
 </div>
 <div class="facts">
@@ -101,6 +114,30 @@ td.n{text-align:right;white-space:nowrap}
 </section>
 
 <section class="band alt">
+<div class="wrap">
+<h2>Qual era a chance de cada grupo chegar a 100%, vista em 5 de outubro</h2>
+<p class="lede">No dia seguinte ao 1º turno, o mercado de previsão apostava em Flávio, e a UFMG via Grêmio e Inter mais perto da Série B do que da permanência. Multiplicando a chance da eleição pela chance do time (tratando as duas como independentes), cada grupo tinha esta probabilidade de fechar o ano perfeito:</p>
+<div class="inputs">
+<div class="fact"><div class="big">Lula 16% · Flávio 84%</div><small>Polymarket, 5/out, logo após a apuração do 1º turno</small></div>
+<div class="fact"><div class="big" style="color:var(--gre)">Grêmio 42,3%</div><small>chance de ficar na Série A (UFMG: 57,7% de risco de queda, após a 28ª rodada)</small></div>
+<div class="fact"><div class="big" style="color:var(--inter)">Inter 31,6%</div><small>chance de ficar na Série A (UFMG: 68,4% de risco de queda, após a 28ª rodada)</small></div>
+</div>
+<div class="prob" id="prob"></div>
+<p class="note">A barra cheia é a chance de 100% de aproveitamento em 5/out. O tracejado marca a chance da parte política sozinha, para mostrar quanto o futebol derrubou cada grupo. ✓ indica quem de fato chegou lá.</p>
+<div class="two ana" style="margin-top:22px">
+<div>
+<p><b>A zebra foi completa.</b> O único grupo que fechou com 100% era o segundo menos provável: cerca de 1 chance em 15. Precisou de duas viradas: Lula contra um mercado que dava 84% a Flávio, e o Grêmio, que ainda chegou a 77,4% de risco de queda em 19/out e entrou na última rodada com 66,4%.</p>
+<p><b>O favorito não levou.</b> O flávio-bolsonarista gremista tinha a melhor chance (35,5%) e acertou o time, mas perdeu a eleição.</p>
+</div>
+<div>
+<p><b>Ninguém era favorito ao ano perfeito.</b> Nem o melhor quadrante passava de 36%, porque os dois times começaram outubro dentro do Z-4 (Grêmio 29 pts, Inter 28).</p>
+<p><b>Ressalva do modelo.</b> A conta supõe que eleição e futebol são independentes, e usa o mercado de previsão, que não é pesquisa. As pesquisas da época davam empate técnico (Datafolha 15/out: Flávio 47% × Lula 45%). Outro modelo, o do Gato Mestre/ge, dava em 9/out só 25,5% de permanência ao Grêmio e 64% ao Inter, o que inverteria a ordem dos gremistas e colorados.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band">
 <div class="wrap two">
 <div>
 <h2>Ranking de aproveitamento</h2>
@@ -119,7 +156,7 @@ td.n{text-align:right;white-space:nowrap}
 </div>
 </section>
 
-<section class="band">
+<section class="band alt">
 <div class="wrap two">
 <div class="ana">
 <h2>Leitura de cada quadrante</h2>
@@ -138,7 +175,7 @@ td.n{text-align:right;white-space:nowrap}
 </div>
 </section>
 
-<section class="band alt">
+<section class="band">
 <div class="wrap">
 <h2>Fontes</h2>
 <ul class="src">
@@ -149,6 +186,12 @@ td.n{text-align:right;white-space:nowrap}
 <li><a href="https://dol.com.br/esporte/esporte-brasil/970071/brasileirao-2026-veja-como-ficou-a-classificacao-apos-a-ultima-rodada">DOL: classificação final do Brasileirão 2026</a></li>
 <li><a href="https://www.terra.com.br/esportes/futebol/copa-sul-americana/rebaixamento-libertadores-e-sul-americana-como-terminou-o-brasileirao-2026-veja-classificacao,976e66b9c7c995933fe8c6185b884cbal7eiugs0.html">Terra: como terminou o Brasileirão 2026</a></li>
 <li><a href="https://www.correiodamanha.com.br/esporte/esportes/2026/11/333356-gremio-e-palmeiras-decidirao-a-copa-do-brasil-2026.html">Correio da Manhã: Grêmio e Palmeiras decidem a Copa do Brasil</a></li>
+<li><a href="https://www.folhadoestado.com.br/politica-nacional/flavio-chega-a-84-no-polymarket-apos-primeiro-turno/643857">Folha do Estado: Flávio chega a 84% no Polymarket após o 1º turno</a></li>
+<li><a href="https://www.estadao.com.br/esportes/futebol/confira-o-que-casa-clube-precisa-para-evitar-rebaixamento-no-brasileirao-npres">Estadão (7/out): probabilidades de rebaixamento da UFMG</a></li>
+<li><a href="https://www.cnnbrasil.com.br/esportes/brasileirao/chances-de-rebaixamento-do-gremio-passam-de-75-veja-a-briga-contra-queda">CNN Brasil (19/out): Grêmio passa de 75% de risco</a></li>
+<li><a href="https://ge.globo.com/rs/futebol/brasileirao-serie-a/noticia/2026/10/09/despedida-da-serie-a-gre-nal-opoe-rivais-sob-risco-de-rebaixamento-conjunto-veja-chances.ghtml">ge (9/out): chances da dupla Gre-Nal pelo Gato Mestre</a></li>
+<li><a href="https://www.opovo.com.br/noticias/politica/eleicoes/2026/10/14/datafolha-e-quaest-divulgam-novas-pesquisas-sobre-2-turno-entre-lula-e-flavio.html">O Povo: Datafolha e Quaest do 2º turno</a></li>
+<li><a href="https://fiibrasil.com/noticia/brasileirao-2026-chances-rebaixamento-38-rodada/">FII Brasil: UFMG antes da última rodada</a></li>
 <li><a href="https://www.jornaldocomercio.com/politica/2026/10/1268179-derrotado-nacionalmente-flavio-bolsonaro-vence-no-rio-grande-do-sul.html">Jornal do Comércio: Flávio vence no RS</a></li>
 </ul>
 <p class="note">Dados de veículos jornalísticos, consultados em 4/12/2026. Confira os números oficiais no TSE e na CBF antes de uso formal.</p>
@@ -157,15 +200,16 @@ td.n{text-align:right;white-space:nowrap}
 
 <script>
 {
-const W={el:1,time:1},MAX=2;
+const W={el:1,time:1},MAX=2,PE={Lula:.16,'Flávio':.84},PT={'Grêmio':.423,Inter:.316};
 const Q=[
  {n:'Lulista gremista',p:'Lula',t:'Grêmio',c:'var(--gre)',el:1,time:1},
  {n:'Lulista colorado',p:'Lula',t:'Inter',c:'var(--inter)',el:1,time:0},
  {n:'Flávio-bolsonarista gremista',p:'Flávio',t:'Grêmio',c:'var(--gre)',el:0,time:1},
  {n:'Flávio-bolsonarista colorado',p:'Flávio',t:'Inter',c:'var(--inter)',el:0,time:0}
 ];
-Q.forEach(q=>{q.pts=q.el*W.el+q.time*W.time;q.pct=Math.round(q.pts/MAX*100)});
+Q.forEach(q=>{q.pe=PE[q.p];q.pt=PT[q.t];q.pp=q.pe*q.pt;q.pts=q.el*W.el+q.time*W.time;q.pct=Math.round(q.pts/MAX*100)});
 const best=Math.max(...Q.map(q=>q.pts));
+const fp=x=>(x*100).toFixed(1).replace('.',',')+'%';
 const d=(ok,txt,sub)=>`<li><span class="d ${ok?'y':'n'}">${ok?'✓':'✗'}</span><span>${txt}</span><em>${sub}</em></li>`;
 Q.forEach((q,i)=>{
  const el=document.getElementById('c'+i);
@@ -178,10 +222,13 @@ Q.forEach((q,i)=>{
  <ul class="chk">
  ${d(q.el,'Ganhou a eleição',q.el?'+1':'0')}
  ${d(q.time,q.t==='Grêmio'?'Escapou da queda (16º)':'Escapou da queda (caiu, 18º)',q.time?'+1':'0')}
- </ul>`;
+ </ul>
+ <div class="odds">Chance de 100% em 5/out: <b>${fp(q.pp)}</b></div>`;
 });
 const sorted=[...Q].sort((a,b)=>b.pts-a.pts);
 document.getElementById('rank').innerHTML=sorted.map(q=>`<div class="row" style="--c:${q.c}"><span class="lbl">${q.n}</span><span class="bar"><i style="width:${q.pct}%"></i></span><span class="v">${q.pct}%</span></div>`).join('');
+const byP=[...Q].sort((a,b)=>b.pp-a.pp);
+document.getElementById('prob').innerHTML=byP.map(q=>`<div class="pr${q.pts===MAX?' hit':''}" style="--c:${q.c}"><span class="lbl">${q.n}<small>${q.p} ${Math.round(q.pe*100)}% × ${q.t} ${fp(q.pt)}</small></span><span class="track"><b style="width:${q.pe*100}%"></b><i style="width:${q.pp*100}%"></i></span><span class="v">${fp(q.pp)}</span></div>`).join('');
 const yn=v=>v?'Sim':'Não';
 document.getElementById('tb').innerHTML=sorted.map(q=>`<tr><td>${q.n}</td><td>${yn(q.el)}</td><td>${yn(q.time)}</td><td class="n"><b>${q.pts}/${MAX}</b></td></tr>`).join('');
 requestAnimationFrame(()=>requestAnimationFrame(()=>document.querySelectorAll('.meter i').forEach(m=>m.style.width=m.dataset.w)));
