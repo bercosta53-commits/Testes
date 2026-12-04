@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Matriz Gre-Nal das Urnas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday/occasion: a provocação de mesa de bar, mas com números checados
+   IDEA placar de estádio + cédula: cada quadrante é um placar com três "gols" possíveis
+   PICTURE matriz 2x2 grande (política x time), cada célula com placar e medidor de aproveitamento
+   COLOUR fundo grafite de placar, azul tricolor #0d80bf, vermelho colorado #e5050f, verde-campo #2fbf71 para acerto
+   TYPE Barlow Condensed 800 (letreiro de placar) + Barlow
+   LAYOUT título no topo, matriz larga abaixo; depois ranking em barras, critérios e fontes; no celular, matriz em uma coluna */
+:root{color-scheme:light dark;--bg:light-dark(#f4f5f2,#111416);--panel:light-dark(#ffffff,#1b2024);--ink:light-dark(#111416,#eef1ee);--mute:light-dark(#4a535a,#a9b3b9);--line:light-dark(#d9ddd8,#2c343a);--gre:#0d80bf;--inter:#e5050f;--ok:#1f9d5b;--no:light-dark(#b9c0c4,#47525a);--gold:#e2a400}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2,.big{font-family:"Barlow Condensed",Impact,sans-serif;font-weight:800;line-height:1.05;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,52px);margin:0 0 10px}
+h2{font-size:clamp(26px,3vw,34px);margin:0 0 14px}
+.lede{max-width:70ch;color:var(--mute);margin:0}
+.lede b{color:var(--ink)}
+.top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px;align-items:end}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.fact{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.fact .big{font-size:30px;white-space:nowrap}
+.fact small{display:block;color:var(--mute);font-size:13px;line-height:1.35}
+.matrix{display:grid;grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:28px}
+.ch{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:22px;padding:8px 14px;border-radius:8px;color:#fff;text-align:center}
+.ch.g{background:var(--gre)}.ch.i{background:var(--inter)}
+.rh{writing-mode:vertical-rl;transform:rotate(180deg);font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:20px;display:flex;align-items:center;justify-content:center;padding:10px 6px;border-radius:8px;background:var(--panel);border:1px solid var(--line)}
+.cell{position:relative;background:#0e1215;color:#eef1ee;border-radius:14px;padding:18px 18px 16px;overflow:hidden;border-top:6px solid var(--c)}
+.cell.win{outline:3px solid var(--gold);outline-offset:3px}
+.cell h3{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:24px;margin:0;line-height:1.1}
+.cell .tag{font-size:13px;color:#a9b3b9;margin:2px 0 12px}
+.score{display:flex;align-items:baseline;gap:10px;margin-bottom:10px}
+.score .big{font-size:clamp(54px,7vw,76px);color:#fff}
+.score span{color:#a9b3b9;font-size:14px}
+.meter{height:12px;background:#2c343a;border-radius:6px;overflow:hidden;margin-bottom:14px}
+.meter i{display:block;height:100%;background:var(--c);border-radius:6px;transition:width 1s ease}
+.chk{list-style:none;margin:0;padding:0;display:grid;gap:7px}
+.chk li{display:grid;grid-template-columns:26px minmax(0,1fr) auto;gap:8px;align-items:center;font-size:15px}
+.chk .d{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:13px;color:#fff}
+.chk .y{background:var(--ok)}.chk .n{background:#4a535a}
+.chk em{font-style:normal;color:#a9b3b9;font-size:13px;white-space:nowrap}
+.crown{position:absolute;top:14px;right:14px;background:var(--gold);color:#111;font-weight:700;font-size:13px;padding:3px 10px;border-radius:99px}
+.note{color:var(--mute);font-size:14px;margin-top:14px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px)}
+.rank{display:grid;gap:12px}
+.row{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 4.2em;gap:12px;align-items:center}
+.row .lbl{font-weight:600;font-size:15px;line-height:1.25}
+.row .bar{height:26px;background:var(--line);border-radius:6px;overflow:hidden}
+.row .bar i{display:block;height:100%;background:var(--c)}
+.row .v{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:24px;text-align:right;white-space:nowrap}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:14px;color:var(--mute);font-weight:600}
+td.n{text-align:right;white-space:nowrap}
+.ana p{margin:0 0 12px;max-width:68ch}
+.ana b{color:var(--ink)}
+.src{font-size:14px;color:var(--mute)}
+.src a{color:inherit}
+.src li{margin-bottom:4px;overflow-wrap:anywhere}
+.alt{background:var(--panel);border-block:1px solid var(--line)}
+@media(max-width:860px){.top,.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.matrix{grid-template-columns:minmax(0,1fr);grid-template-rows:none}.matrix .ch,.matrix .rh,.matrix .corner{display:none}.cell .tag{display:block}table{font-size:13px}th,td{padding:6px 4px}.row{grid-template-columns:minmax(0,1fr) 4em}.row .bar{grid-column:1/-1;grid-row:2}}
+@media(prefers-reduced-motion:reduce){.meter i{transition:none}}
+</style>
+</head>
+<body>
+<section class="band">
+<div class="wrap">
+<div class="top">
+<div>
+<h1>Lulista gremista foi quem mais comemorou em 2026: 4 de 5 pontos possíveis</h1>
+<p class="lede">Ninguém levou a eleição <b>no 1º turno</b> (Flávio 47,03% × Lula 45,16% dos válidos, e nenhum passou de 50%). Por isso a matriz pontua três momentos: quem <b>liderou o 1º turno</b>, quem <b>ganhou a eleição</b> no 2º turno e quem <b>escapou do rebaixamento</b> no Brasileirão.</p>
+</div>
+<div class="facts">
+<div class="fact"><div class="big">47,03%</div><small>Flávio no 1º turno (4/out): liderou, mas não venceu</small></div>
+<div class="fact"><div class="big">Lula</div><small>reeleito no 2º turno (25/out): 64,26 mi × 59,83 mi votos</small></div>
+<div class="fact"><div class="big" style="color:var(--gre)">16º · 44</div><small>Grêmio fica na Série A</small></div>
+<div class="fact"><div class="big" style="color:var(--inter)">18º · 41</div><small>Inter rebaixado (perdeu 3×2 do Cruzeiro na última rodada)</small></div>
+</div>
+</div>
+
+<div class="matrix" id="mx">
+<div class="corner"></div>
+<div class="ch g">Gremista</div>
+<div class="ch i">Colorado</div>
+<div class="rh">Lulista</div>
+<div id="c0"></div><div id="c1"></div>
+<div class="rh">Flávio-bolsonarista</div>
+<div id="c2"></div><div id="c3"></div>
+</div>
+<p class="note">Pontuação: liderar o 1º turno vale 1 ponto (alegria parcial), ganhar a eleição vale 2, salvar o time vale 2. Total possível: 5.</p>
+</div>
+</section>
+
+<section class="band alt">
+<div class="wrap two">
+<div>
+<h2>Ranking de aproveitamento</h2>
+<div class="rank" id="rank"></div>
+<p class="note">Mesmo com pesos iguais (1/1/1), o lulista gremista e o flávio-bolsonarista gremista empatariam em 2 de 3, e o colorado de qualquer lado ficaria atrás. O peso maior da eleição final é o que desempata.</p>
+</div>
+<div>
+<h2>A matriz em números</h2>
+<div class="scroll">
+<table>
+<thead><tr><th>Perfil</th><th>Liderou 1º turno</th><th>Ganhou a eleição</th><th>Time salvo</th><th class="n">Pontos</th></tr></thead>
+<tbody id="tb"></tbody>
+</table>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band">
+<div class="wrap two">
+<div class="ana">
+<h2>Leitura de cada quadrante</h2>
+<p><b>Lulista gremista (80%).</b> Passou o susto da noite de 4 de outubro, quando Flávio terminou na frente contrariando as pesquisas, mas virou a eleição no 2º turno. No futebol, o Grêmio escapou em 16º e ainda está na final da Copa do Brasil contra o Palmeiras (6/dez, em Brasília). O quadrante campeão.</p>
+<p><b>Flávio-bolsonarista gremista (60%).</b> Teve a melhor noite de 1º turno e viu seu candidato vencer com folga no Rio Grande do Sul, mas perdeu a eleição nacional. O time salvo garante o segundo lugar.</p>
+<p><b>Lulista colorado (40%).</b> Ganhou o que mais pesa na política, mas viu o Inter cair na última rodada, terminando em 18º com 41 pontos. Ano de sentimentos opostos.</p>
+<p><b>Flávio-bolsonarista colorado (20%).</b> Só teve o 1º turno para comemorar: perdeu a eleição e o time foi rebaixado. O pior ano possível na matriz.</p>
+</div>
+<div class="ana">
+<h2>O que define o resultado</h2>
+<p><b>O time pesa mais que a política no ranking.</b> Os dois gremistas ficam em 1º e 2º; os dois colorados, em 3º e 4º. A camisa separa as linhas da matriz antes do voto.</p>
+<p><b>O 1º turno enganou os dois lados.</b> Quem estava com Flávio comemorou cedo; quem estava com Lula sofreu cedo. O resultado final inverteu essa ordem.</p>
+<p><b>Caveat gaúcho.</b> No RS, Flávio venceu nos dois turnos (cerca de 58% dos válidos no 2º, segundo a cobertura local), então no círculo social de um gaúcho o flávio-bolsonarista provavelmente se sentiu menos derrotado do que o placar nacional sugere. Já Porto Alegre deu vitória a Lula.</p>
+<p><b>Pendente:</b> se o Grêmio vencer a Copa do Brasil no dia 6, os dois quadrantes gremistas ganham um bônus que esta matriz ainda não conta.</p>
+</div>
+</div>
+</section>
+
+<section class="band alt">
+<div class="wrap">
+<h2>Fontes</h2>
+<ul class="src">
+<li><a href="https://en.wikipedia.org/wiki/2026_Brazilian_general_election">Wikipedia: 2026 Brazilian general election</a></li>
+<li><a href="https://hubpolitico.com.br/eleicoes/2026/apuracao/presidente/1-turno">Hub Político: resultado do 1º turno</a></li>
+<li><a href="https://www.notisul.com.br/resultado-eleicao-presidencial-2026-flavio-lula/">Notisul: Flávio termina 1º turno à frente de Lula</a></li>
+<li><a href="https://www.jota.info/eleicoes/eleicoes-2026/ao-vivo-eleicoes-2026-lula-e-reeleito-presidente-da-republica-em-virada-historica">JOTA: Lula é reeleito</a></li>
+<li><a href="https://dol.com.br/esporte/esporte-brasil/970071/brasileirao-2026-veja-como-ficou-a-classificacao-apos-a-ultima-rodada">DOL: classificação final do Brasileirão 2026</a></li>
+<li><a href="https://www.terra.com.br/esportes/futebol/copa-sul-americana/rebaixamento-libertadores-e-sul-americana-como-terminou-o-brasileirao-2026-veja-classificacao,976e66b9c7c995933fe8c6185b884cbal7eiugs0.html">Terra: como terminou o Brasileirão 2026</a></li>
+<li><a href="https://www.correiodamanha.com.br/esporte/esportes/2026/11/333356-gremio-e-palmeiras-decidirao-a-copa-do-brasil-2026.html">Correio da Manhã: Grêmio e Palmeiras decidem a Copa do Brasil</a></li>
+<li><a href="https://www.jornaldocomercio.com/politica/2026/10/1268179-derrotado-nacionalmente-flavio-bolsonaro-vence-no-rio-grande-do-sul.html">Jornal do Comércio: Flávio vence no RS</a></li>
+</ul>
+<p class="note">Dados de veículos jornalísticos, consultados em 4/12/2026. Confira os números oficiais no TSE e na CBF antes de uso formal.</p>
+</div>
+</section>
+
+<script>
+{
+const W={t1:1,el:2,time:2},MAX=5;
+const Q=[
+ {n:'Lulista gremista',p:'Lula',t:'Grêmio',c:'var(--gre)',t1:0,el:1,time:1},
+ {n:'Lulista colorado',p:'Lula',t:'Inter',c:'var(--inter)',t1:0,el:1,time:0},
+ {n:'Flávio-bolsonarista gremista',p:'Flávio',t:'Grêmio',c:'var(--gre)',t1:1,el:0,time:1},
+ {n:'Flávio-bolsonarista colorado',p:'Flávio',t:'Inter',c:'var(--inter)',t1:1,el:0,time:0}
+];
+Q.forEach(q=>{q.pts=q.t1*W.t1+q.el*W.el+q.time*W.time;q.pct=Math.round(q.pts/MAX*100)});
+const best=Math.max(...Q.map(q=>q.pts));
+const d=(ok,txt,sub)=>`<li><span class="d ${ok?'y':'n'}">${ok?'✓':'✗'}</span><span>${txt}</span><em>${sub}</em></li>`;
+Q.forEach((q,i)=>{
+ const el=document.getElementById('c'+i);
+ el.className='cell'+(q.pts===best?' win':'');
+ el.style.setProperty('--c',q.c);
+ el.innerHTML=`${q.pts===best?'<span class="crown">Melhor ano</span>':''}
+ <h3>${q.n}</h3><div class="tag">vota ${q.p}, torce ${q.t}</div>
+ <div class="score"><span class="big">${q.pts}/${MAX}</span><span>${q.pct}% de aproveitamento</span></div>
+ <div class="meter"><i style="width:0" data-w="${q.pct}%"></i></div>
+ <ul class="chk">
+ ${d(q.t1,'Liderou o 1º turno',q.t1?'+1':'0')}
+ ${d(q.el,'Ganhou a eleição',q.el?'+2':'0')}
+ ${d(q.time,q.t==='Grêmio'?'Escapou da queda (16º)':'Escapou da queda (caiu, 18º)',q.time?'+2':'0')}
+ </ul>`;
+});
+const sorted=[...Q].sort((a,b)=>b.pts-a.pts);
+document.getElementById('rank').innerHTML=sorted.map(q=>`<div class="row" style="--c:${q.c}"><span class="lbl">${q.n}</span><span class="bar"><i style="width:${q.pct}%"></i></span><span class="v">${q.pct}%</span></div>`).join('');
+const yn=v=>v?'Sim':'Não';
+document.getElementById('tb').innerHTML=sorted.map(q=>`<tr><td>${q.n}</td><td>${yn(q.t1)}</td><td>${yn(q.el)}</td><td>${yn(q.time)}</td><td class="n"><b>${q.pts}/${MAX}</b></td></tr>`).join('');
+requestAnimationFrame(()=>requestAnimationFrame(()=>document.querySelectorAll('.meter i').forEach(m=>m.style.width=m.dataset.w)));
+}
+</script>
+</body>
+</html>
