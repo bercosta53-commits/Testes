@@ -27,6 +27,19 @@ const WHOOSH = {
   c: { file: "audio/whoosh-c.mp3", peak: 9 },
 };
 
+// Volumes dos efeitos, calibrados por loudness (LUFS momentâneo):
+// trilha ≈ -18 LUFS na introdução e ≈ -13 LUFS no corpo; cada efeito fica
+// de 13 a 15 dB abaixo dela, para ser sentido sem competir com a música.
+// Whooshes normalizados com pico de -16 LUFS; shimmer -7; sino -25.
+const SFX = {
+  whooshTitle: 0.09, // ≈ -37 LUFS, sobre a introdução abafada
+  whooshSlide: 0.22, // ≈ -29 LUFS
+  whooshZoom: 0.18, // ≈ -31 LUFS
+  shimmerOpening: 0.06, // ≈ -32 LUFS
+  shimmerLogo: 0.1, // ≈ -27 LUFS
+  chime: 0.5, // ≈ -31 LUFS
+};
+
 const Sfx: React.FC<{
   file: string;
   at: number;
@@ -81,8 +94,8 @@ export const StoriesDiTrento: React.FC = () => {
       />
 
       {/* Efeitos */}
-      <Sfx name="Shimmer abertura" file="audio/shimmer.mp3" at={46} peak={25} volume={0.35} />
-      <Sfx name="Whoosh saída do título" {...WHOOSH.c} at={PHOTOS_START} volume={0.55} />
+      <Sfx name="Shimmer abertura" file="audio/shimmer.mp3" at={46} peak={25} volume={SFX.shimmerOpening} />
+      <Sfx name="Whoosh saída do título" {...WHOOSH.c} at={PHOTOS_START} volume={SFX.whooshTitle} />
       {PHOTOS.slice(1).map((_, k) => {
         const i = k + 1;
         const v = variantFor(i);
@@ -93,12 +106,12 @@ export const StoriesDiTrento: React.FC = () => {
             name={`Whoosh foto ${i + 1}`}
             {...w}
             at={CUTS[i]}
-            volume={v === "zoom" ? 0.3 : w === WHOOSH.b ? 0.6 : 0.4}
+            volume={v === "zoom" ? SFX.whooshZoom : SFX.whooshSlide}
           />
         );
       })}
-      <Sfx name="Shimmer logo" file="audio/shimmer.mp3" at={LOGO_START} peak={25} volume={0.45} />
-      <Sfx name="Sino logo" file="audio/chime.mp3" at={FINAL_HIT} volume={0.3} />
+      <Sfx name="Shimmer logo" file="audio/shimmer.mp3" at={LOGO_START} peak={25} volume={SFX.shimmerLogo} />
+      <Sfx name="Sino logo" file="audio/chime.mp3" at={FINAL_HIT} volume={SFX.chime} />
     </AbsoluteFill>
   );
 };
