@@ -4,15 +4,21 @@ export const WIDTH = 1080;
 export const HEIGHT = 1920;
 
 const BEAT = 60 / 122; // segundos por batida
-const PHOTOS_START_S = 7.131; // entrada da batida cheia da trilha
+// A trilha começa 1 compasso adiante do original, encurtando a abertura.
+const PHOTOS_START_S = 5.164; // entrada da batida cheia da trilha
 
-export const PHOTOS = Array.from(
-  { length: 22 },
-  (_, i) => `fotos/predio-${String(i + 1).padStart(2, "0")}.jpg`,
+// Ordem de exibição (número do arquivo predio-XX). A 2 fecha o passeio.
+const ORDER = [1, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 2];
+
+export const PHOTOS = ORDER.map(
+  (n) => `fotos/predio-${String(n).padStart(2, "0")}.jpg`,
 );
 
 // Fotos paisagem recebem panorâmica horizontal dentro do quadro.
-export const LANDSCAPE = new Set([0, 11, 21]);
+const LANDSCAPE_FILES = [1, 12, 22];
+export const LANDSCAPE = new Set(
+  ORDER.flatMap((n, i) => (LANDSCAPE_FILES.includes(n) ? [i] : [])),
+);
 
 // Duração de cada foto em batidas: a primeira com 2, depois alterna 4 e 2.
 const beatsPerPhoto = PHOTOS.map((_, i) =>
@@ -33,5 +39,5 @@ export const CUTS: number[] = (() => {
 
 export const PHOTOS_START = CUTS[0];
 export const LOGO_START = CUTS[CUTS.length - 1];
-export const FINAL_HIT = Math.round(41.2 * FPS);
-export const DURATION = Math.round(42.5 * FPS);
+export const FINAL_HIT = Math.round(39.233 * FPS);
+export const DURATION = Math.round(40.5 * FPS);

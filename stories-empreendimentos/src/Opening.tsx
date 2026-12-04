@@ -54,7 +54,7 @@ export const Opening: React.FC = () => {
           }}
         />
 
-        {/* LANÇAMENTOS */}
+        {/* OBRAS */}
         <div style={{ overflow: "hidden", paddingBottom: 6 }}>
           <div
             style={{
@@ -71,7 +71,7 @@ export const Opening: React.FC = () => {
               opacity: interpolate(frame, [18, 40], [0, 1], clamp),
             }}
           >
-            LANÇAMENTOS
+            OBRAS
           </div>
         </div>
 
