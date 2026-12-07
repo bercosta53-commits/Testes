@@ -14,8 +14,8 @@ DATA = [
     ("Sicoob Cred", "Meta Ads", Decimal("1607.32"), "#243C9A", "#FFFFFF"),
     ("Playbook Viacredi", "Meta Ads", Decimal("1564.76"), "#4969DB", "#FFFFFF"),
     ("Diagnóstico", "Meta Ads", Decimal("1253.75"), "#86A6ED", "#111827"),
-    ("Search BOFU", "Google Ads", Decimal("817.66"), "#0B827B", "#FFFFFF"),
-    ("Institucional", "Google Ads", Decimal("81.13"), "#83C9BB", "#111827"),
+    ("Search BOFU", "Google Ads", Decimal("817.66"), "#D23B3B", "#FFFFFF"),
+    ("Institucional", "Google Ads", Decimal("81.13"), "#F2B53A", "#111827"),
 ]
 
 TOTAL = sum(d[2] for d in DATA)
@@ -238,7 +238,7 @@ add(
 add(f'<rect x="{M}" y="{BAR_Y}" width="{f(meta_w - 2)}" height="{BAR_H}" rx="5" fill="#243C9A"/>')
 add(
     f'<rect x="{f(M + meta_w + 2)}" y="{BAR_Y}" width="{f(bar_w - meta_w - 2)}" height="{BAR_H}" '
-    f'rx="5" fill="#0B827B"/>'
+    f'rx="5" fill="#D23B3B"/>'
 )
 
 NY = 1016
@@ -261,7 +261,7 @@ html = f"""<!DOCTYPE html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ubots — Share de investimento por campanha</title>
-<meta name="claude:search" content="Prancha estática 16:9 com gráfico de rosca do share de investimento em mídia paga entre cinco campanhas de Meta Ads e Google Ads, legenda editorial com percentuais e barra de consolidação por plataforma. Visual claro, sóbrio, em azuis e verdes petróleo.">
+<meta name="claude:search" content="Prancha estática 16:9 com gráfico de rosca do share de investimento em mídia paga entre cinco campanhas de Meta Ads e Google Ads, legenda editorial com percentuais e barra de consolidação por plataforma. Visual claro, sóbrio, em azuis e vermelho e amarelo.">
 <style>
   html,body{{margin:0;height:100%;background:{BG};}}
   body{{display:flex;align-items:center;justify-content:center;}}

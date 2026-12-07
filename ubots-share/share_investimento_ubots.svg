@@ -9,8 +9,8 @@
 <path d="M520.00 306.00 A272.00 272.00 0 0 1 777.68 665.08 L684.92 633.73 A174.08 174.08 0 0 0 520.00 403.92 Z" fill="#243C9A"><title>Sicoob Cred · 30,19%</title></path>
 <path d="M777.68 665.08 A272.00 272.00 0 0 1 366.07 802.25 L421.49 721.52 A174.08 174.08 0 0 0 684.92 633.73 Z" fill="#4969DB"><title>Playbook Viacredi · 29,39%</title></path>
 <path d="M366.07 802.25 A272.00 272.00 0 0 1 282.64 445.17 L368.09 492.99 A174.08 174.08 0 0 0 421.49 721.52 Z" fill="#86A6ED"><title>Diagnóstico · 23,55%</title></path>
-<path d="M282.64 445.17 A272.00 272.00 0 0 1 494.00 307.25 L503.36 404.72 A174.08 174.08 0 0 0 368.09 492.99 Z" fill="#0B827B"><title>Search BOFU · 15,36%</title></path>
-<path d="M494.00 307.25 A272.00 272.00 0 0 1 520.00 306.00 L520.00 403.92 A174.08 174.08 0 0 0 503.36 404.72 Z" fill="#83C9BB"><title>Institucional · 1,52%</title></path>
+<path d="M282.64 445.17 A272.00 272.00 0 0 1 494.00 307.25 L503.36 404.72 A174.08 174.08 0 0 0 368.09 492.99 Z" fill="#D23B3B"><title>Search BOFU · 15,36%</title></path>
+<path d="M494.00 307.25 A272.00 272.00 0 0 1 520.00 306.00 L520.00 403.92 A174.08 174.08 0 0 0 503.36 404.72 Z" fill="#F2B53A"><title>Institucional · 1,52%</title></path>
 <line x1="520.00" y1="405.92" x2="520.00" y2="304.00" stroke="#F8FAFC" stroke-width="5"/>
 <line x1="683.02" y1="633.09" x2="779.58" y2="665.72" stroke="#F8FAFC" stroke-width="5"/>
 <line x1="422.62" y1="719.87" x2="364.94" y2="803.90" stroke="#F8FAFC" stroke-width="5"/>
@@ -45,12 +45,12 @@
 <text x="1080" y="638" font-size="15" font-weight="600" letter-spacing="2" fill="#64748B">GOOGLE ADS<tspan font-weight="400" letter-spacing="0.4"> · 2 campanhas · R$ 898,79</tspan></text>
 <text x="1800" y="638" text-anchor="end" font-size="15" font-weight="600" letter-spacing="2" fill="#64748B">SHARE</text>
 <line x1="1080" y1="652" x2="1800" y2="652" stroke="#E2E8F0" stroke-width="1.5"/>
-<rect x="1080" y="680" width="14" height="14" rx="3" fill="#0B827B"/>
+<rect x="1080" y="680" width="14" height="14" rx="3" fill="#D23B3B"/>
 <text x="1112" y="694" font-size="24" font-weight="500" fill="#111827">Search BOFU</text>
 <text x="1112" y="723" font-size="20" fill="#64748B">R$ 817,66</text>
 <text x="1800" y="714" text-anchor="end" font-size="36" font-weight="600" letter-spacing="-0.8" fill="#111827">15,36<tspan font-size="24" font-weight="500" fill="#64748B" dx="2">%</tspan></text>
 <line x1="1112" y1="744" x2="1800" y2="744" stroke="#E2E8F0" stroke-width="1"/>
-<rect x="1080" y="764" width="14" height="14" rx="3" fill="#83C9BB"/>
+<rect x="1080" y="764" width="14" height="14" rx="3" fill="#F2B53A"/>
 <text x="1112" y="778" font-size="24" font-weight="500" fill="#111827">Institucional</text>
 <text x="1112" y="807" font-size="20" fill="#64748B">R$ 81,13</text>
 <text x="1800" y="798" text-anchor="end" font-size="36" font-weight="600" letter-spacing="-0.8" fill="#111827">1,52<tspan font-size="24" font-weight="500" fill="#64748B" dx="2">%</tspan></text>
@@ -59,7 +59,7 @@
 <text x="1800" y="930" text-anchor="end" font-size="20" font-weight="500" fill="#111827"><tspan fill="#64748B" font-weight="400">R$ 898,79 · </tspan>Google Ads <tspan font-weight="600">16,88%</tspan></text>
 <text x="960.0" y="930" text-anchor="middle" font-size="15" font-weight="600" letter-spacing="2" fill="#64748B">CONSOLIDAÇÃO POR PLATAFORMA</text>
 <rect x="120" y="948" width="1394.42" height="10" rx="5" fill="#243C9A"/>
-<rect x="1518.42" y="948" width="281.58" height="10" rx="5" fill="#0B827B"/>
+<rect x="1518.42" y="948" width="281.58" height="10" rx="5" fill="#D23B3B"/>
 <text x="120" y="1016" font-size="20" fill="#64748B">Sicoob Cred e Playbook Viacredi concentram <tspan font-weight="600" fill="#111827">59,57%</tspan> do investimento.</text>
 <text x="1800" y="1016" text-anchor="end" font-size="16" fill="#64748B">Fonte: Meta Ads e Google Ads | Período não informado nos relatórios fornecidos.</text>
 </svg>
