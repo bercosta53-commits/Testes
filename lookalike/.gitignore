@@ -1,0 +1,5 @@
+# dados de clientes e resultados nunca vão para o repositório
+*.xlsx
+*.parquet
+clientes*.csv
+!clientes.modelo.csv
